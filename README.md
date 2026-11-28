@@ -634,11 +634,13 @@
 - [Livinglist/Hacki](https://github.com/Livinglist/Hacki) – A highly customizable, open-source Hacker News client.
 - [Merrit/nyrna](https://github.com/Merrit/nyrna) – Suspend games and applications.
 - [MjKey/Mods-Manager-MR](https://github.com/MjKey/Mods-Manager-MR) – Mods Manager for Marvel Rivals
+- [Satellite-im/Uplink](https://github.com/Satellite-im/Uplink) – (Alpha Software) Secure, end-to-end encrypted text, voice and video in one app, written atop Flutter, Dart, WebRTC, iroh and many more awesome projects and protocols.
 - [anandnet/Harmony-Music](https://github.com/anandnet/Harmony-Music) – A cross platform App for streaming Music
 - [commetchat/commet](https://github.com/commetchat/commet) – Your space to connect
 - [cypherstack/stack_wallet](https://github.com/cypherstack/stack_wallet) – Stack Wallet, a multicoin, cryptocurrency wallet
 - [ente/ente](https://github.com/ente/ente) – 💚 End-to-end encrypted cloud for everything.
 - [flutter/flutter](https://github.com/flutter/flutter) – Flutter makes it easy and fast to build beautiful apps for mobile and beyond
+- [fluxerapp/flutter_client](https://github.com/fluxerapp/flutter_client) – Official Fluxer Mobile client built on the Flutter framework.
 - [krille-chan/fluffychat](https://github.com/krille-chan/fluffychat) – The cutest instant messenger in the [matrix]
 - [localsend/localsend](https://github.com/localsend/localsend) – An open-source cross-platform alternative to AirDrop
 - [proninyaroslav/libretrack](https://github.com/proninyaroslav/libretrack) – Private, cross-platform package tracking app
@@ -834,7 +836,7 @@
 - [projectdiscovery/proxify](https://github.com/projectdiscovery/proxify) – A versatile and portable proxy for capturing, manipulating, and replaying HTTP/HTTPS traffic on the go.
 - [projectdiscovery/subfinder](https://github.com/projectdiscovery/subfinder) – Fast passive subdomain enumeration tool.
 - [rclone/rclone-ui](https://github.com/rclone/rclone-ui) – The cross-platform GUI for rclone & S3.
-- [rmitchellscott/reManager](https://github.com/rmitchellscott/reManager) – Linux, MacOS, and Windows desktop app for managing mods on reMarkable tablets
+- [rmitchellscott/reManager](https://github.com/rmitchellscott/reManager) – Linux, MacOS, Windows, iOS, and Android app for managing mods on reMarkable tablets
 - [rsxdalv/TTS-WebUI](https://github.com/rsxdalv/TTS-WebUI) – A single Gradio + React WebUI with extensions for ACE-Step, OmniVoice, Kimi Audio, Piper TTS, GPT-SoVITS, CosyVoice, XTTSv2, DIA, Kokoro, OpenVoice, ParlerTTS, Stable Audio, MMS, StyleTTS2, MAGNet, AudioGen, MusicGen, Tortoise, RVC, Vocos, Demucs, SeamlessM4T, and Bark!
 - [rule110-io/surge](https://github.com/rule110-io/surge) – Surge is a p2p filesharing app designed to utilize blockchain technologies to enable 100% anonymous file transfers. Surge is end-to-end encrypted, decentralized and open source.
 - [s0md3v/Smap](https://github.com/s0md3v/Smap) – a drop-in replacement for Nmap powered by shodan.io
@@ -1803,7 +1805,6 @@
 - [Barafu/IrateGoose](https://github.com/Barafu/IrateGoose) – A GUI to turn on the surround sound capability of Pipewire
 - [Barre/privaxy](https://github.com/Barre/privaxy) – Privaxy is the next generation tracker and advertisement blocker. It blocks ads and trackers by MITMing HTTP(s) traffic. Also check out my new project, https://github.com/Barre/ZeroFS
 - [BeechatNetworkSystemsLtd/rns-vpn-rs](https://github.com/BeechatNetworkSystemsLtd/rns-vpn-rs) – VPN over Reticulum mesh network
-- [Belobug/VIctory-Belobug-AMD](https://github.com/Belobug/VIctory-Belobug-AMD)
 - [BloopAI/bloop](https://github.com/BloopAI/bloop) – bloop is a fast code search engine written in Rust.
 - [Browsers-software/browsers](https://github.com/Browsers-software/browsers) – Open the right browser at the right time
 - [BurntSushi/jiff](https://github.com/BurntSushi/jiff) – A datetime library for Rust that encourages you to jump into the pit of success.
@@ -1862,7 +1863,6 @@
 - [Quozul/PicoLimbo](https://github.com/Quozul/PicoLimbo) – A lightweight Minecraft server written from scratch in Rust supporting Minecraft versions from 1.7.2 up to 26.3.
 - [RVC-Project/obs-rvc](https://github.com/RVC-Project/obs-rvc) – Retrieval-based Voice Conversion as an OBS plugin
 - [Riken7/one_tui](https://github.com/Riken7/one_tui) – Your onedrive,inside your terminal!
-- [Satellite-im/Uplink](https://github.com/Satellite-im/Uplink) –  (Alpha Software) Secure, Encrypted, P2P chat written atop Warp, IPFS, LibP2P, Dioxus and many more awesome projects and protocols. 
 - [Scarjit/ts3-sec-cuda-rs](https://github.com/Scarjit/ts3-sec-cuda-rs) – A optionally CUDA accelerated Teamspeak3 Security Level bruteforcer.
 - [Schachte/space-monitor-rs](https://github.com/Schachte/space-monitor-rs) – A Rust crate for subscribing and retrieving the current active space on Mac OS X
 - [Schniz/fnm](https://github.com/Schniz/fnm) – 🚀 Fast and simple Node.js version manager, built in Rust
