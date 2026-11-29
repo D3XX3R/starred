@@ -463,6 +463,7 @@
 - [clsid2/mpc-hc](https://github.com/clsid2/mpc-hc) – Media Player Classic
 - [cravvnn/deadlock-dolly](https://github.com/cravvnn/deadlock-dolly) – A camera-path editor for local Deadlock replays. Capture the free camera, shape a shot and play it back with animated framing and camera variables.
 - [creewick/MontereyRainmeter](https://github.com/creewick/MontereyRainmeter) – MacOS style widget pack for Windows
+- [dashdogy/MFG-Unlocker](https://github.com/dashdogy/MFG-Unlocker) –  DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs
 - [davidedmundson/kiot](https://github.com/davidedmundson/kiot) – Linux (KDE?) integration for Home Assistant via MQTT
 - [dekomote/vermouth](https://github.com/dekomote/vermouth) – A native C++/Qt Linux launcher for Windows, Steam, GOG and retro games. 2.3 MB installed. Zero bloat. KDE-first.
 - [deminimis/minimalimageviewer](https://github.com/deminimis/minimalimageviewer) – The most lightweight image viewer for Windows, supporting a wide range of image formats. 
@@ -822,7 +823,7 @@
 - [netdata/netdata](https://github.com/netdata/netdata) – Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations
 - [nixys/nxs-data-anonymizer](https://github.com/nixys/nxs-data-anonymizer) – A tool for anonymizing PostgreSQL and MySQL databases' dump
 - [offen/docker-volume-backup](https://github.com/offen/docker-volume-backup) – Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox, Google Drive or SSH compatible storage
-- [ollama/ollama](https://github.com/ollama/ollama) – Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- [ollama/ollama](https://github.com/ollama/ollama) – Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 - [open-wanderer/wanderer](https://github.com/open-wanderer/wanderer) – wanderer is a self-hosted trail database. Save your adventures!
 - [openziti/zrok](https://github.com/openziti/zrok) – Secure internet sharing made simple.
 - [ozencb/couchtube](https://github.com/ozencb/couchtube) – 📺 A self-hosted, YouTube based application that recreates the feel of a TV channel. CouchTube schedules YouTube video playback dynamically from user-defined channel lists. Customize, share, and submit JSON-based playlists to make CouchTube your own!
@@ -1524,6 +1525,7 @@
 - [Off-World-Live/obs-spout2-plugin](https://github.com/Off-World-Live/obs-spout2-plugin) – A Plugin for OBS Studio to enable Spout2 (https://github.com/leadedge/Spout2) input / output
 - [OscarTienda/SunSync](https://github.com/OscarTienda/SunSync) – Add your Lutris, Steam, Heroic and other launcher games to Sunshine, with a KDE GUI and a virtual display that matches your Moonlight client's resolution.
 - [P-Adamiec/Free-Games-Claimer-Remaster](https://github.com/P-Adamiec/Free-Games-Claimer-Remaster) – A complete ground-up Python remaster inspired by https://github.com/vogler/free-games-claimer
+- [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) – A continuation of Leonida, the Xbox > PC port interface for GTA VI
 - [RVC-Project/Retrieval-based-Voice-Conversion-WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) – Easily train a good VC model with voice data <= 10 mins!
 - [RaccoonTamer/Reddit-Crawler](https://github.com/RaccoonTamer/Reddit-Crawler) – Reddit Media Downloader is a Python application designed to simplify the process of downloading images and GIFs from Reddit. It allows users to specify a subreddit and number of posts to fetch, then automatically retrieves and downloads all available media files.  The app features built-in cache logic, which remembers previously downloaded posts to
 - [RareDevs/Rare](https://github.com/RareDevs/Rare) – Rare is an open source alternative for Epic Games Launcher, using Legendary.
@@ -1879,6 +1881,7 @@
 - [Steel-Foundation/SteelMC](https://github.com/Steel-Foundation/SteelMC) – A Minecraft server in Rust focused on a strong foundation and performance
 - [StractOrg/stract](https://github.com/StractOrg/stract) – web search done right
 - [SyscallBrain/virsh-tui](https://github.com/SyscallBrain/virsh-tui) – Keyboard-driven terminal UI for libvirt/virsh, with vim keys and live graphs
+- [TaynanGT/Vice-Tay](https://github.com/TaynanGT/Vice-Tay) – VIctory tuned and fixed for an RTX 4090: runs the Xbox Series title from your own files. Built on Marvisak/VIctory and its forks; everyone is credited in the README and docs/credits.md.
 - [TheAlexDev23/power-options](https://github.com/TheAlexDev23/power-options) – Most feature-complete Linux GUI power management solution.
 - [TheCactusVert/mpv-sponsorblock](https://github.com/TheCactusVert/mpv-sponsorblock) – MPV plugin that allow you to skip sponsors while watching YouTube videos
 - [TobiasMarschner/ferrishare](https://github.com/TobiasMarschner/ferrishare) – Simple, self-hostable filesharing application with builtin end-to-end encryption
@@ -1936,6 +1939,7 @@
 - [crossbeam-rs/crossbeam](https://github.com/crossbeam-rs/crossbeam) – Tools for concurrent programming in Rust
 - [dalance/procs](https://github.com/dalance/procs) – A modern replacement for ps written in Rust
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) – Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
+- [darknessgithb-pixel/Sweepr](https://github.com/darknessgithb-pixel/Sweepr) – A cleaner for .AppImage and .config files, as well as lots of other leftover files and applications, so that your system is left clean after uninstallation.
 - [daviddl9/rfind](https://github.com/daviddl9/rfind) – rfind is a supercharged alternative to the classic *nix find command, written in rust.
 - [daxartio/taskline](https://github.com/daxartio/taskline) – The library enables the creation of scheduled tasks via Redis for Rust
 - [ddxy/whispercat](https://github.com/ddxy/whispercat)
@@ -2620,7 +2624,7 @@
 - [younesaassila/ttv-lol-pro](https://github.com/younesaassila/ttv-lol-pro) – TTV LOL PRO removes most livestream ads from Twitch.
 - [ytmdesktop/ytmdesktop](https://github.com/ytmdesktop/ytmdesktop) – A Desktop App for YouTube Music
 - [zephraOSS/Apple-Music-RPC](https://github.com/zephraOSS/Apple-Music-RPC) – Discord RPC for Apple Music and iTunes with easy-to-use interface and setup
-- [zevnda/steam-game-idler](https://github.com/zevnda/steam-game-idler) – Farm Steam trading cards, manage achievements, and idle games automatically. An all-in-one alternative to ArchiSteamFarm, Steam Achievement Manager, and Idle Master
+- [zevnda/steam-game-idler](https://github.com/zevnda/steam-game-idler) – Farm Steam trading cards, manage achievements, and idle games automatically. A cross-platform alternative to ArchiSteamFarm, Steam Achievement Manager, and Idle Master
 - [zoriya/Kyoo](https://github.com/zoriya/Kyoo) – A portable and vast media library solution.
 
 <div id="vbscript"></div>
