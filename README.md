@@ -145,6 +145,7 @@
 - [Unixcraft-Studios/X3Dctl](https://github.com/Unixcraft-Studios/X3Dctl) – X3Dctl is a lightweight Linux CLI utility for AMD X3D processors that enables deterministic mode control, CCD-aware process affinity, and predictable workload isolation.
 - [ValdikSS/GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) – GoodbyeDPI — Deep Packet Inspection circumvention utility (for Windows)
 - [Zelda64Recomp/Zelda64Recomp](https://github.com/Zelda64Recomp/Zelda64Recomp) – Static recompilation of Majora's Mask (and soon Ocarina of Time) for PC (Windows/Linux/Mac)
+- [ZiZc3/VI-Patch](https://github.com/ZiZc3/VI-Patch) – VI patches for PS5
 - [arcbtc/bitcoinVend](https://github.com/arcbtc/bitcoinVend) – Offline bitcoin vending machine
 - [arendst/Tasmota](https://github.com/arendst/Tasmota) – Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at
 - [baresip/baresip](https://github.com/baresip/baresip) – Baresip is a modular SIP User-Agent with audio and video support
@@ -863,7 +864,6 @@
 - [twitchdev/twitch-cli](https://github.com/twitchdev/twitch-cli) – The official Twitch CLI to make developing on Twitch easier.
 - [txthinking/brook](https://github.com/txthinking/brook) – A cross-platform programmable network tool
 - [uber/kraken](https://github.com/uber/kraken) – P2P Docker registry capable of distributing TBs of data in seconds
-- [usememos/memos](https://github.com/usememos/memos) – Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
 - [vegidio/umd](https://github.com/vegidio/umd) – A desktop app to easily download media files hosted on popular websites.
 - [wagoodman/dive](https://github.com/wagoodman/dive) – A tool for exploring each layer in a docker image
 - [windtf/wireproxy](https://github.com/windtf/wireproxy) – Wireguard client that exposes itself as a socks5 proxy
@@ -1360,7 +1360,7 @@
 - [revk/xESP32-Faikout](https://github.com/revk/xESP32-Faikout) – ESP32 based module to control Daikin aircon units
 - [samuelmaddock/metastream](https://github.com/samuelmaddock/metastream) – Watch streaming media with friends.
 - [scholablade/Deadobe](https://github.com/scholablade/Deadobe) – A free culture list of free software alternatives to Adobe products, MIRROR: https://codeberg.org/Scholablade/Deadobe
-- [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) – 🚀 Awesome list of open source applications for macOS. https://t.me/s/opensourcemacosapps
+- [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) – 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
 - [sigvt/komet](https://github.com/sigvt/komet) – ☄️ Tweetdeck for YouTube Live Chat
 - [spacebarchat/spacebarchat](https://github.com/spacebarchat/spacebarchat) – 📬 Spacebar is a free open source selfhostable discord compatible communication platform
 - [sqreen/awesome-nodejs-projects](https://github.com/sqreen/awesome-nodejs-projects) – Curated list of awesome open-source applications made with Node.js
@@ -1512,6 +1512,7 @@
 - [Le-Maxime/HA-Addons](https://github.com/Le-Maxime/HA-Addons)
 - [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) – Free and Open Source Machine Translation API. Self-hosted, offline capable and easy to setup.
 - [LooLzzz/docking-station](https://github.com/LooLzzz/docking-station)
+- [LuckyHead11/ViceLauncher](https://github.com/LuckyHead11/ViceLauncher) – Launcher for the public GTA VI PC port projects tracked at portwatch-vi.xyz. Installs, builds and runs them against your own game copy in a separate workspace, with presets, saves and run reports. Windows (WPF) and Linux (GTK 4 + Proton); contains no game files.
 - [M4TH1EU/HA-EasyComputerManager](https://github.com/M4TH1EU/HA-EasyComputerManager) – An easy to use HomeAssistant integration to control (dualboot) computers.
 - [Mailu/Mailu](https://github.com/Mailu/Mailu) – Insular email distribution - mail server as Docker images
 - [MalloyDelacroix/DownloaderForReddit](https://github.com/MalloyDelacroix/DownloaderForReddit) – The Downloader for Reddit is a GUI application with some advanced features to extract and download submitted content from reddit.
@@ -1917,6 +1918,7 @@
 - [bjn7/passkeyd](https://github.com/bjn7/passkeyd) – An Opinionated WebAuthn Authenticator
 - [bottlerocket-os/bottlerocket](https://github.com/bottlerocket-os/bottlerocket) – An operating system designed for hosting containers
 - [bragefuglseth/keypunch](https://github.com/bragefuglseth/keypunch) – Practice your typing skills
+- [brauliobo/zensmu](https://github.com/brauliobo/zensmu) – Safety-first Rust CLI, live TUI, and unprivileged GUI for AMD Ryzen SMU control and telemetry on Linux
 - [brcly/linuwux-runtime](https://github.com/brcly/linuwux-runtime) – A lightweight Rust compatibility runtime for Windows games running through Wine and Proton on Linux.
 - [can1357/kAirPods](https://github.com/can1357/kAirPods) – Native AirPods integration for KDE Plasma 6 with real-time battery monitoring, noise control, and panel widget.
 - [ccxt/binance-rs](https://github.com/ccxt/binance-rs) – Rust Library for the Binance API
@@ -2415,7 +2417,7 @@
 - [Zaarrg/DropBot](https://github.com/Zaarrg/DropBot) – Drop Bot. Automaticlly Farms every Drop available like Rust for ya and now also your Custom Channel's
 - [abdfnx/botway](https://github.com/abdfnx/botway) – 🤖 Generate, build, handle and deploy your own Bot with your favorite language, for Discord, or Telegram, or even Slack
 - [aceberg/AnyAppStart](https://github.com/aceberg/AnyAppStart) – Control panel to Start/Stop/View Logs for apps in Docker, Systemd, VMs or anything else (with user scripts)
-- [acehox/auto-publisher](https://github.com/acehox/auto-publisher) – Discord bot to automatically publish messages or news in your announcement channels
+- [acehox/auto-publisher](https://github.com/acehox/auto-publisher) – Discord bot that automatically publishes messages in your announcement channels. Used by 18,000+ communities.
 - [actionsflow/actionsflow](https://github.com/actionsflow/actionsflow) – The free Zapier/IFTTT alternative for developers to automate your workflows based on Github actions
 - [activepieces/activepieces](https://github.com/activepieces/activepieces) – AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents
 - [actualbudget/actual](https://github.com/actualbudget/actual) – A local-first personal finance app
@@ -2610,6 +2612,7 @@
 - [undernightcore/dockerizalo](https://github.com/undernightcore/dockerizalo) – The simplest deployment platform made for self-hosters.
 - [unsearchapp/unsearch](https://github.com/unsearchapp/unsearch) – Unsearch is an open-source, cross-browser manager for browsing activity.
 - [upscayl/upscayl](https://github.com/upscayl/upscayl) – 🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.
+- [usememos/memos](https://github.com/usememos/memos) – Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
 - [uwu/shelter](https://github.com/uwu/shelter) – an attempt to prepare for the worst
 - [vatger/atciss](https://github.com/vatger/atciss) – Virtual Air Traffic Control Information Support System 
 - [veovera/enhanced-rtmp](https://github.com/veovera/enhanced-rtmp) – This industry-sanctioned project introduces significant enhancements to the RTMP and FLV specifications, outlining advanced features aimed at revitalizing and modernizing the RTMP solution.
