@@ -390,7 +390,7 @@
 - [DwayneM20/Steam-Log-Collector](https://github.com/DwayneM20/Steam-Log-Collector) – Cross-platform desktop application for collecting and managing log files from Steam games. Provides both a command-line interface (CLI) and a graphical user interface (GUI) to help users locate, view, and organize game log files for troubleshooting purposes.
 - [FEX-Emu/FEX](https://github.com/FEX-Emu/FEX) – A fast usermode x86 and x86-64 emulator for Arm64 Linux
 - [FalconOscuro/Helldivers-Voice-Stratagem](https://github.com/FalconOscuro/Helldivers-Voice-Stratagem)
-- [FashionFreedom/Seamly2D](https://github.com/FashionFreedom/Seamly2D) – Open source patternmaking software to democratize fashion.
+- [FashionFreedom/Seamly2D](https://github.com/FashionFreedom/Seamly2D) – Open source parametric CAD patternmaking software to democratize fashion.
 - [FeatureNAB/air-sensor](https://github.com/FeatureNAB/air-sensor) – Smart Air Quality Sensor built using ESP32, SEN66 and ESPHome
 - [GPSnoopy/RayTracingInVulkan](https://github.com/GPSnoopy/RayTracingInVulkan) – Implementation of Peter Shirley's Ray Tracing In One Weekend book using Vulkan and NVIDIA's RTX extension.
 - [GameTechDev/PresentMon](https://github.com/GameTechDev/PresentMon) – Capture and analyze the high-level performance characteristics of graphics applications on Windows.
@@ -476,6 +476,7 @@
 - [drk1wi/Portspoof](https://github.com/drk1wi/Portspoof) – Portspoof
 - [emsesp/EMS-ESP32](https://github.com/emsesp/EMS-ESP32) – ESP32 firmware to read and control EMS and Heatronic compatible equipment such as boilers, thermostats, solar modules, and heat pumps
 - [erickutcher/httpdownloader](https://github.com/erickutcher/httpdownloader) – HTTP(S) download manager that uses input/output completion ports (IOCP).
+- [eugeniosegala/MAKO](https://github.com/eugeniosegala/MAKO) – Next-generation, Vulkan-powered graphics layer for Linux gaming, bringing frame generation, scaling and more,  to Steam Deck, Steam Machine and desktop Linux.
 - [exeldro/obs-source-profiler](https://github.com/exeldro/obs-source-profiler)
 - [f3d-app/f3d](https://github.com/f3d-app/f3d) – Fast and minimalist 3D viewer.
 - [falkTX/Carla](https://github.com/falkTX/Carla) – Audio plugin host
@@ -642,7 +643,7 @@
 - [cypherstack/stack_wallet](https://github.com/cypherstack/stack_wallet) – Stack Wallet, a multicoin, cryptocurrency wallet
 - [ente/ente](https://github.com/ente/ente) – 💚 End-to-end encrypted cloud for everything.
 - [flutter/flutter](https://github.com/flutter/flutter) – Flutter makes it easy and fast to build beautiful apps for mobile and beyond
-- [fluxerapp/flutter_client](https://github.com/fluxerapp/flutter_client) – Official Fluxer Mobile client built on the Flutter framework.
+- [fluxerapp/flutter_client](https://github.com/fluxerapp/flutter_client) – Official Fluxer Mobile and Oxygen (desktop) client built on the Flutter framework.
 - [krille-chan/fluffychat](https://github.com/krille-chan/fluffychat) – The cutest instant messenger in the [matrix]
 - [localsend/localsend](https://github.com/localsend/localsend) – An open-source cross-platform alternative to AirDrop
 - [proninyaroslav/libretrack](https://github.com/proninyaroslav/libretrack) – Private, cross-platform package tracking app
@@ -1019,7 +1020,7 @@
 - [MycroftAI/mimic-recording-studio](https://github.com/MycroftAI/mimic-recording-studio) – Mimic Recording Studio is a Docker-based application you can install to record voice samples, which can then be trained into a TTS voice with Mimic2
 - [NoUsername10/Sunlight_Visualizer](https://github.com/NoUsername10/Sunlight_Visualizer) – A Home Assistant integration for sunlight-based automations and visualization. Sunlight Visualizer calculates wall, roof, radiation, and shading-demand sensors for blinds, awnings, HVAC, solar insights, and comfort automations, then visualizes the same data in a 3D Lovelace card with sun position, shadows, solar power, grid flow, and Energy HUD
 - [OpenTransitHub/Trainboard-App](https://github.com/OpenTransitHub/Trainboard-App) – Clean Departure Board mainly for DB Trains running on JavaScript
-- [OpenTubeX/OpenTubeX](https://github.com/OpenTubeX/OpenTubeX) – 📺 Highly customizable, open-source YouTube client with privacy in mind. Can also play from all yt-dlp supported sites.
+- [OpenTubeX/OpenTubeX](https://github.com/OpenTubeX/OpenTubeX) – 📺 Highly customizable YouTube client for power users, with privacy in mind. Can also play from all yt-dlp supported sites.
 - [PlaceDE-Official/place-overlay](https://github.com/PlaceDE-Official/place-overlay)
 - [PrismarineJS/mineflayer](https://github.com/PrismarineJS/mineflayer) – Create Minecraft bots with a powerful, stable, and high level JavaScript API.
 - [REVENGE977/Xenon-Bot-JavaScript-Edition](https://github.com/REVENGE977/Xenon-Bot-JavaScript-Edition) – non-official xenon bot javascript edition , a bot for backup discord servers and more features .
@@ -1122,6 +1123,7 @@
 - [reisxd/TizenTube](https://github.com/reisxd/TizenTube) – A TizenBrew module to remove ads and add support for SponsorBlock for your Tizen TV.
 - [rogerantony-dev/affiliate-tracker](https://github.com/rogerantony-dev/affiliate-tracker)
 - [ryzetech/cider4obs](https://github.com/ryzetech/cider4obs) – Display what you're playing onstream! No complicated setup, no login, just OBS and a browser source!
+- [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) – 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
 - [sh-dv/hat.sh](https://github.com/sh-dv/hat.sh) – Encrypt and Decrypt files securely in your browser.
 - [sioaeko/Equicord-splitLargeFile](https://github.com/sioaeko/Equicord-splitLargeFile) – Splits user-selected files into attachment-sized parts and reconstructs them locally for Vencord and Equicord.
 - [sonnyp/Junction](https://github.com/sonnyp/Junction) – Application/browser chooser
@@ -1360,7 +1362,6 @@
 - [revk/xESP32-Faikout](https://github.com/revk/xESP32-Faikout) – ESP32 based module to control Daikin aircon units
 - [samuelmaddock/metastream](https://github.com/samuelmaddock/metastream) – Watch streaming media with friends.
 - [scholablade/Deadobe](https://github.com/scholablade/Deadobe) – A free culture list of free software alternatives to Adobe products, MIRROR: https://codeberg.org/Scholablade/Deadobe
-- [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) – 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
 - [sigvt/komet](https://github.com/sigvt/komet) – ☄️ Tweetdeck for YouTube Live Chat
 - [spacebarchat/spacebarchat](https://github.com/spacebarchat/spacebarchat) – 📬 Spacebar is a free open source selfhostable discord compatible communication platform
 - [sqreen/awesome-nodejs-projects](https://github.com/sqreen/awesome-nodejs-projects) – Curated list of awesome open-source applications made with Node.js
@@ -1520,6 +1521,7 @@
 - [MaxLastBreath/nx-optimizer](https://github.com/MaxLastBreath/nx-optimizer)
 - [MylarComics/mylar3](https://github.com/MylarComics/mylar3) – The automated Comic Book downloader (cbr/cbz).
 - [NOMM-Team/nomm-app](https://github.com/NOMM-Team/nomm-app) – Native Open Mod Manager
+- [NOXCIS/Wiregate](https://github.com/NOXCIS/Wiregate) – 🥷🏼  AmneziaWG + WireGuard VPN Server with Web UI + TOR + DnsCrypt + Pihole +AdGuard
 - [Neoncat-OG/TrollStore-IPAs](https://github.com/Neoncat-OG/TrollStore-IPAs)
 - [NeptuneHub/AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI) – AudioMuse-AI uses sonic analysis to rediscover forgotten songs, uncover hidden connections in your music library, and generate intelligent playlists for Navidrome, Jellyfin, LMS, Lyrion, Emby and Plex: no metadata or external services required.
 - [NotPrab/.NET-Obfuscator](https://github.com/NotPrab/.NET-Obfuscator) – Lists of .NET Obfuscator (Free, Freemium, Paid and Open Source )
@@ -1642,7 +1644,7 @@
 - [glomatico/gamdl](https://github.com/glomatico/gamdl) – A command-line app for downloading Apple Music songs, albums, playlists, music videos, and uploaded videos.
 - [gnhen/midscroll](https://github.com/gnhen/midscroll) – FOSS Middle Mouse Scroll replacement for Linux
 - [goauthentik/authentik](https://github.com/goauthentik/authentik) – The authentication glue you need.
-- [gonzaroman/superinstall](https://github.com/gonzaroman/superinstall) – A modern, lightweight universal GUI installer for Linux. Effortlessly install .deb, AppImage, Flatpak, and Snap packages with a sleek PySide6 interface.
+- [gonzaroman/superinstall](https://github.com/gonzaroman/superinstall) – Universal app installer for Linux: install and uninstall .deb, .rpm, AppImage, Flatpak and Snap packages with drag & drop. Simple GUI for Ubuntu, Debian, Linux Mint, Zorin OS, Fedora, openSUSE and Arch. Works on old PCs, auto-updates.
 - [got-feedBack/feedBack-demucs-server](https://github.com/got-feedBack/feedBack-demucs-server)
 - [gottagofaster236/Twitch-Channel-Points-Miner](https://github.com/gottagofaster236/Twitch-Channel-Points-Miner) – A simple script that will watch a stream for you and get the channel points
 - [gptme/gptme](https://github.com/gptme/gptme) – Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!
@@ -1846,7 +1848,6 @@
 - [LemmyNet/lemmy](https://github.com/LemmyNet/lemmy) – 🐀 A decentralised discussion platform for communities.
 - [Lodestone-Team/lodestone](https://github.com/Lodestone-Team/lodestone) – A free, open source server hosting tool for Minecraft and other multiplayer games
 - [Majora320/steamid-ng](https://github.com/Majora320/steamid-ng) – An easy-to-use steamid type with functions to parse and render steam2 and steam3 IDs.
-- [Marvisak/VIctory](https://github.com/Marvisak/VIctory) – An attempt at running GTA VI on PC
 - [MolotovCherry/virtual-display-rs](https://github.com/MolotovCherry/virtual-display-rs) – A Windows virtual display driver to add multiple virtual monitors to your PC! For Win10+. Works with VR, obs, streaming software, etc
 - [Morganamilo/paru](https://github.com/Morganamilo/paru) – Feature packed AUR helper
 - [Moulberry/PandoraLauncher](https://github.com/Moulberry/PandoraLauncher) – Pandora is a modern Minecraft launcher that balances ease-of-use with powerful instance management features 
@@ -1863,6 +1864,7 @@
 - [PixelP4radise/house_simulator_rust](https://github.com/PixelP4radise/house_simulator_rust) – A Rust adaptation of a School Project meant to be done in C++ with ncurses
 - [ProjectLeonidaL/leonida](https://github.com/ProjectLeonidaL/leonida) – Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.
 - [Pumpkin-MC/Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) – Empowering everyone to host fast and efficient Minecraft servers
+- [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver)
 - [Quozul/PicoLimbo](https://github.com/Quozul/PicoLimbo) – A lightweight Minecraft server written from scratch in Rust supporting Minecraft versions from 1.7.2 up to 26.3.
 - [RVC-Project/obs-rvc](https://github.com/RVC-Project/obs-rvc) – Retrieval-based Voice Conversion as an OBS plugin
 - [Riken7/one_tui](https://github.com/Riken7/one_tui) – Your onedrive,inside your terminal!
@@ -1882,7 +1884,6 @@
 - [Steel-Foundation/SteelMC](https://github.com/Steel-Foundation/SteelMC) – A Minecraft server in Rust focused on a strong foundation and performance
 - [StractOrg/stract](https://github.com/StractOrg/stract) – web search done right
 - [SyscallBrain/virsh-tui](https://github.com/SyscallBrain/virsh-tui) – Keyboard-driven terminal UI for libvirt/virsh, with vim keys and live graphs
-- [TaynanGT/Vice-Tay](https://github.com/TaynanGT/Vice-Tay) – VIctory tuned and fixed for an RTX 4090: runs the Xbox Series title from your own files. Built on Marvisak/VIctory and its forks; everyone is credited in the README and docs/credits.md.
 - [TheAlexDev23/power-options](https://github.com/TheAlexDev23/power-options) – Most feature-complete Linux GUI power management solution.
 - [TheCactusVert/mpv-sponsorblock](https://github.com/TheCactusVert/mpv-sponsorblock) – MPV plugin that allow you to skip sponsors while watching YouTube videos
 - [TobiasMarschner/ferrishare](https://github.com/TobiasMarschner/ferrishare) – Simple, self-hostable filesharing application with builtin end-to-end encryption
@@ -2023,6 +2024,7 @@
 - [linebender/druid](https://github.com/linebender/druid) – A data-first Rust-native UI design toolkit. 
 - [lissy93/AdGuardian-Term](https://github.com/lissy93/AdGuardian-Term) – 🛡️ Terminal-based, real-time traffic monitoring and statistics for your AdGuard Home instance
 - [liveask/liveask](https://github.com/liveask/liveask) – A one-stop solution for moderating discussions and Q&As.
+- [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem)
 - [louis-e/arnis](https://github.com/louis-e/arnis) – Generate any location from the real world in Minecraft with a high level of detail.
 - [lsk569937453/Spire](https://github.com/lsk569937453/Spire) – The High Performance Proxy/Load Balancer
 - [luleyleo/clapgrep](https://github.com/luleyleo/clapgrep) – Search through all your files
@@ -2141,7 +2143,6 @@
 - [trifectatechfoundation/sudo-rs](https://github.com/trifectatechfoundation/sudo-rs) – A safety oriented and memory safe implementation of sudo and su
 - [trifectatechfoundation/teach-rs](https://github.com/trifectatechfoundation/teach-rs) – A modular, reusable university course for Rust
 - [trumank/uesave](https://github.com/trumank/uesave) – Rust library and CLI to read and write Unreal Engine save files
-- [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) – VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
 - [tsukinaha/tsukimi](https://github.com/tsukinaha/tsukimi) – A simple third-party Jellyfin client for Linux
 - [tw93/Pake](https://github.com/tw93/Pake) – Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
 - [twitch-rs/twitch_api](https://github.com/twitch-rs/twitch_api) – Rust library for talking with the Twitch API aka. "Helix", TMI and more! Use Twitch endpoints fearlessly!
@@ -2669,7 +2670,6 @@
 - [Durss/Twitchat](https://github.com/Durss/Twitchat) – Full featured Twitch chat alternative to fill gaps from the official one.
 - [EpicnessTwo/StreamLurker](https://github.com/EpicnessTwo/StreamLurker) – A Lurk Client for Twitch
 - [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) – An Open Source YouTube app for privacy
-- [NOXCIS/Wiregate](https://github.com/NOXCIS/Wiregate) – 🥷🏼  AmneziaWG + WireGuard VPN Server with Web UI + TOR + DnsCrypt + Pihole +AdGuard
 - [TarkovTracker/TarkovTracker](https://github.com/TarkovTracker/TarkovTracker) – TarkovTracker - a webapp for tracking and planning your progress in the game Escape From Tarkov.
 - [TeamPiped/Piped](https://github.com/TeamPiped/Piped) – An alternative privacy-friendly YouTube frontend which is efficient by design.
 - [Yacht-sh/Yacht](https://github.com/Yacht-sh/Yacht) – A web interface for managing docker containers with an emphasis on templating to provide 1 click deployments. Think of it like a decentralized app store for servers that anyone can make packages for.
