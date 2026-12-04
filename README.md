@@ -784,6 +784,7 @@
 - [evcc-io/evcc](https://github.com/evcc-io/evcc) – smart charging ☀️🚘
 - [everywall/ladder](https://github.com/everywall/ladder) – Selfhosted alternative to 12ft.io. and 1ft.io. Proxy to remove CORS headers and modify HTML
 - [folbricht/routedns](https://github.com/folbricht/routedns) – DNS stub resolver, proxy and router with support for DoT, DoH, DoQ, and DTLS
+- [gabehf/Koito](https://github.com/gabehf/Koito) – Koito is a modern, themeable scrobbler that you can use with any program that scrobbles to a custom ListenBrainz URL
 - [gempir/justlog](https://github.com/gempir/justlog) – twitch logging platform
 - [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) – Modern Docker Management, Designed for Everyone
 - [gilbertchen/duplicacy](https://github.com/gilbertchen/duplicacy) – A new generation cloud backup tool 
@@ -1528,7 +1529,6 @@
 - [Off-World-Live/obs-spout2-plugin](https://github.com/Off-World-Live/obs-spout2-plugin) – A Plugin for OBS Studio to enable Spout2 (https://github.com/leadedge/Spout2) input / output
 - [OscarTienda/SunSync](https://github.com/OscarTienda/SunSync) – Add your Lutris, Steam, Heroic and other launcher games to Sunshine, with a KDE GUI and a virtual display that matches your Moonlight client's resolution.
 - [P-Adamiec/Free-Games-Claimer-Remaster](https://github.com/P-Adamiec/Free-Games-Claimer-Remaster) – A complete ground-up Python remaster inspired by https://github.com/vogler/free-games-claimer
-- [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) – A port interface for running Xbox games on PC
 - [RVC-Project/Retrieval-based-Voice-Conversion-WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) – Easily train a good VC model with voice data <= 10 mins!
 - [RaccoonTamer/Reddit-Crawler](https://github.com/RaccoonTamer/Reddit-Crawler) – Reddit Media Downloader is a Python application designed to simplify the process of downloading images and GIFs from Reddit. It allows users to specify a subreddit and number of posts to fetch, then automatically retrieves and downloads all available media files.  The app features built-in cache logic, which remembers previously downloaded posts to
 - [RareDevs/Rare](https://github.com/RareDevs/Rare) – Rare is an open source alternative for Epic Games Launcher, using Legendary.
@@ -1863,7 +1863,6 @@
 - [PhilipK/BoilR](https://github.com/PhilipK/BoilR) – Synchronize games from other platforms into your Steam library
 - [PixelP4radise/house_simulator_rust](https://github.com/PixelP4radise/house_simulator_rust) – A Rust adaptation of a School Project meant to be done in C++ with ncurses
 - [Pumpkin-MC/Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) – Empowering everyone to host fast and efficient Minecraft servers
-- [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver)
 - [Quozul/PicoLimbo](https://github.com/Quozul/PicoLimbo) – A lightweight Minecraft server written from scratch in Rust supporting Minecraft versions from 1.7.2 up to 26.3.
 - [RVC-Project/obs-rvc](https://github.com/RVC-Project/obs-rvc) – Retrieval-based Voice Conversion as an OBS plugin
 - [Riken7/one_tui](https://github.com/Riken7/one_tui) – Your onedrive,inside your terminal!
@@ -1918,7 +1917,7 @@
 - [bjn7/passkeyd](https://github.com/bjn7/passkeyd) – An Opinionated WebAuthn Authenticator
 - [bottlerocket-os/bottlerocket](https://github.com/bottlerocket-os/bottlerocket) – An operating system designed for hosting containers
 - [bragefuglseth/keypunch](https://github.com/bragefuglseth/keypunch) – Practice your typing skills
-- [brauliobo/zensmu](https://github.com/brauliobo/zensmu) – Safety-first Rust CLI, live TUI, and unprivileged GUI for AMD Ryzen SMU control and telemetry on Linux
+- [brauliobo/zensmu](https://github.com/brauliobo/zensmu) – Rust CLI, live TUI, and unprivileged GUI for AMD Ryzen SMU control and telemetry on Linux
 - [brcly/linuwux-runtime](https://github.com/brcly/linuwux-runtime) – A lightweight Rust compatibility runtime for Windows games running through Wine and Proton on Linux.
 - [can1357/kAirPods](https://github.com/can1357/kAirPods) – Native AirPods integration for KDE Plasma 6 with real-time battery monitoring, noise control, and panel widget.
 - [ccxt/binance-rs](https://github.com/ccxt/binance-rs) – Rust Library for the Binance API
@@ -2040,6 +2039,7 @@
 - [meteroid-oss/meteroid](https://github.com/meteroid-oss/meteroid) – Open-source Pricing and Billing Infrastructure 🚀 Subscription management, Invoicing, Pricing, Usage-based billing, Cost limiting, Grandfathering, Experiments, Revenue analytics & Actionable insights 
 - [microsoft/openvmm](https://github.com/microsoft/openvmm) – Home of OpenVMM and OpenHCL
 - [microsoft/windows-rs](https://github.com/microsoft/windows-rs) – Rust for Windows
+- [mingue/journal-viewer](https://github.com/mingue/journal-viewer) – Visualize your systemd logs with filters, themes... built on Rust & Vue
 - [monroeclinton/mwm](https://github.com/monroeclinton/mwm) – My Window Manager
 - [moonrepo/moon](https://github.com/moonrepo/moon) – A build system and monorepo management tool for the web ecosystem, written in Rust.
 - [mountain-loop/yaak](https://github.com/mountain-loop/yaak) – The most intuitive desktop API client. Organize and execute REST, GraphQL, WebSockets, Server Sent Events, and gRPC 🦬
@@ -2053,6 +2053,7 @@
 - [niri-wm/niri](https://github.com/niri-wm/niri) – A scrollable-tiling Wayland compositor.
 - [not-matthias/obs-rs](https://github.com/not-matthias/obs-rs) – Capture frames of any game using OBS. 
 - [nushell/nushell](https://github.com/nushell/nushell) – A new type of shell
+- [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)
 - [o2sh/onefetch](https://github.com/o2sh/onefetch) – Command-line Git information tool
 - [obdev/littlesnitch-linux](https://github.com/obdev/littlesnitch-linux) – Open Source components of Little Snitch for Linux
 - [obhq/obliteration](https://github.com/obhq/obliteration) – Experimental free and open-source PlayStation 4 kernel
@@ -2161,12 +2162,11 @@
 - [w4/rgit](https://github.com/w4/rgit) – 🏯 blazingly fast web frontend for git repositories
 - [warpdotdev/warp](https://github.com/warpdotdev/warp) – Warp is an agentic development environment, born out of the terminal.
 - [wasmerio/wasmer](https://github.com/wasmerio/wasmer) – 🚀 Fast and lightweight sandboxes for your apps and AI agents
-- [wayvr-org/wayvr](https://github.com/wayvr-org/wayvr) – Your way to enjoy VR on Linux. Run apps inside VR & access your Wayland/X11 screens from Monado/WiVRn/SteamVR.
+- [wayvr-org/wayvr](https://github.com/wayvr-org/wayvr) – Your way to enjoy VR on Linux, incl. Frame. Run apps inside VR & access your Wayland/X11 screens from Monado/WiVRn/SteamVR.
 - [waywallen/waywallen](https://github.com/waywallen/waywallen) – Wallpaper Manager for Linux
 - [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) – A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.
 - [wiiznokes/fan-control](https://github.com/wiiznokes/fan-control) – Control your fans with different behaviors
 - [word-sys/puls](https://github.com/word-sys/puls) – A unified system monitoring and management tool for Linux
-- [xcl-dev/xcl](https://github.com/xcl-dev/xcl) – Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL
 - [xodus-gaming/xodus](https://github.com/xodus-gaming/xodus) – The great gaming migration to Linux and macOS
 - [yamadapc/augmented-audio](https://github.com/yamadapc/augmented-audio) – Rust - Augmented Audio Libraries
 - [yapfast/yapfast](https://github.com/yapfast/yapfast) – A lightweight Discord client without the web browser. Native, written in Rust, about 30 MB of RAM idle.
