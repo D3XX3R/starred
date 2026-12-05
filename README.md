@@ -1074,6 +1074,7 @@
 - [edo44/edoStereo](https://github.com/edo44/edoStereo) – BetterDiscord Stereo Plugin, better discord stereo plugin
 - [exa-studio/ApiVault](https://github.com/exa-studio/ApiVault) – Your gateway to a world of public APIs.
 - [fireshare-app/fireshare](https://github.com/fireshare-app/fireshare) – Self host your media and share with unique links
+- [floccusaddon/floccus](https://github.com/floccusaddon/floccus) – :cloud: Sync your bookmarks privately across browsers and devices
 - [forscht/ddrive](https://github.com/forscht/ddrive) – Discord as a filesystem.
 - [freyja-home-and-magic/sessionless](https://github.com/freyja-home-and-magic/sessionless) – A repo for the sessionless protocol
 - [google/virtual-authenticators-tab](https://github.com/google/virtual-authenticators-tab) – Debug webauthn with a chrome extension that adds a virtual authenticators tab to devtools
@@ -1629,7 +1630,7 @@
 - [endurain-project/endurain](https://github.com/endurain-project/endurain) –  Endurain is a self-hosted fitness tracking service designed to give users full control over their data and hosting environment
 - [ente0/hashCrack](https://github.com/ente0/hashCrack) – Interactive Python CLI that wraps Hashcat with guided menus for wordlist, rule-based, brute-force, and hybrid attacks. Supporting 300+ hash types including WPA2, NTLM, bcrypt, ZIP, and more.
 - [envolution/aurdex](https://github.com/envolution/aurdex) – Textual-based terminal interface for browsing AUR package metadata with GIT exploration
-- [erez-c137/NetSpeedTray](https://github.com/erez-c137/NetSpeedTray) – A lightweight, open-source network monitor for Windows that displays live upload/download speeds directly on the Taskbar with a native look and feel.
+- [erez-c137/NetSpeedTray](https://github.com/erez-c137/NetSpeedTray) – Live network speeds, CPU/GPU stats and temperatures right on your Windows taskbar. Free, open source, signed, no telemetry.
 - [evangelosmeklis/peepdb](https://github.com/evangelosmeklis/peepdb) – CLI tool and python library to inspect databases fast.
 - [f0e/csgo-rank-reveal](https://github.com/f0e/csgo-rank-reveal) – Super simple CS:GO rank revealer utilising the -netconport launch option
 - [facefusion/facefusion](https://github.com/facefusion/facefusion) – Industry leading face manipulation platform
@@ -1946,7 +1947,7 @@
 - [ddxy/whispercat](https://github.com/ddxy/whispercat)
 - [dejwi/tauri-chat-app](https://github.com/dejwi/tauri-chat-app) – Chat app with client&server written in rust ; handles data streamed on a TCP socket
 - [denoland/deno](https://github.com/denoland/deno) – A modern runtime for JavaScript and TypeScript.
-- [dmaivel/ntoseye](https://github.com/dmaivel/ntoseye) – WinDbg-like kernel debugger for Windows, from Linux and macOS
+- [dmaivel/ntoseye](https://github.com/dmaivel/ntoseye) – WinDbg-like Windows kernel debugger for Linux, macOS, and Windows
 - [dottorblaster/cauldron](https://github.com/dottorblaster/cauldron) – A native Instapaper client for the Linux desktop
 - [dyc3/steamguard-cli](https://github.com/dyc3/steamguard-cli) – A linux utility for generating 2FA codes for Steam and managing Steam trade, market, and other confirmations. 
 - [e-tho/bzmenu](https://github.com/e-tho/bzmenu) – Launcher-driven Bluetooth manager for Linux
@@ -2189,7 +2190,7 @@
 
 - [AdrienPoupa/docker-compose-nas](https://github.com/AdrienPoupa/docker-compose-nas) – Simple Docker Compose NAS featuring Sonarr, Radarr, Prowlarr, Jellyfin, qBittorrent, PIA VPN and Traefik with SSL support
 - [Benexl/yt-x](https://github.com/Benexl/yt-x) – Posix script to browse youtube plus other yt-dlp supported sites from your terminal (fzf) or app launcher (rofi) with optional previews. (supports bash, zsh and dash)
-- [BrowserBox/BrowserBox](https://github.com/BrowserBox/BrowserBox) – BrowserBox remote browser isolation for secure web access and AI agents
+- [BrowserBox/BrowserBox](https://github.com/BrowserBox/BrowserBox) – Self-hosted remote browser isolation (RBI) that runs Chromium on your servers and streams sessions to any web browser.
 - [CachyOS/linux-cachyos](https://github.com/CachyOS/linux-cachyos) – Archlinux Kernel based on different schedulers and some other performance improvements.
 - [ChimeraOS/chimeraos](https://github.com/ChimeraOS/chimeraos) – A Steam Big Picture based couch gaming OS
 - [Deadboy666/h3adcr-b](https://github.com/Deadboy666/h3adcr-b) – the headcrab approaches..
@@ -2473,7 +2474,6 @@
 - [efzynx/truckers-tool-linux](https://github.com/efzynx/truckers-tool-linux) – A web-based save editor for Euro Truck Simulator 2 and American Truck Simulator on Linux. Edit your profile data (money, XP, skills) directly from the browser — no Windows tools needed.
 - [element-hq/element-desktop](https://github.com/element-hq/element-desktop) – A glossy Matrix collaboration client for desktop.
 - [ericwang401/echo-soundboard](https://github.com/ericwang401/echo-soundboard) – A free soundboard that looks beautiful and works
-- [floccusaddon/floccus](https://github.com/floccusaddon/floccus) – :cloud: Sync your bookmarks privately across browsers and devices
 - [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) – A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.
 - [flybywiresim/aircraft](https://github.com/flybywiresim/aircraft) – The A32NX & A380X Project are community driven open source projects to create free Airbus aircraft in Microsoft Flight Simulator that are as close to reality as possible.
 - [fmalcher/soundcraft-ui](https://github.com/fmalcher/soundcraft-ui) – Connection library for the Soundcraft Ui Series (Ui12, Ui16, Ui24R) written in JavaScript/TypeScript
