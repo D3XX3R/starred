@@ -335,6 +335,7 @@
 - [mhwlng/streamdeck-elite](https://github.com/mhwlng/streamdeck-elite) – Elgato Stream Deck plugin for Elite Dangerous
 - [microsoft/CsWin32](https://github.com/microsoft/CsWin32) – A source generator to add a user-defined set of Win32 P/Invoke methods and supporting types to a C# project.
 - [mikeoliphant/ChartPlayer](https://github.com/mikeoliphant/ChartPlayer) – Visual player for song charts synchronized to music recordings
+- [mikeoliphant/Stompbox](https://github.com/mikeoliphant/Stompbox) – Guitar amplification and effects pedalboard simulation
 - [neatchee/nvidiaProfileInspectorForkAIO](https://github.com/neatchee/nvidiaProfileInspectorForkAIO) – An attempt to merge all work from forks of nvProfileInspector into a single release
 - [netchx/netch](https://github.com/netchx/netch) – A simple proxy client
 - [nilaoda/N_m3u8DL-RE](https://github.com/nilaoda/N_m3u8DL-RE) – Cross-Platform, modern and powerful stream downloader for MPD/M3U8/ISM. English/简体中文/繁體中文. 
@@ -515,7 +516,6 @@
 - [microsoft/terminal](https://github.com/microsoft/terminal) – The new Windows Terminal and the original Windows console host, all in the same place!
 - [microsoft/winget-cli](https://github.com/microsoft/winget-cli) – WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface).
 - [microsoft/wslg](https://github.com/microsoft/wslg) – Enabling the Windows Subsystem for Linux to include support for Wayland and X server related scenarios
-- [mikeoliphant/Stompbox](https://github.com/mikeoliphant/Stompbox) – Guitar amplification and effects pedalboard simulation
 - [mikeoliphant/neural-amp-modeler-lv2](https://github.com/mikeoliphant/neural-amp-modeler-lv2) – Neural Amp Modeler LV2 plugin
 - [misyltoad/dxup](https://github.com/misyltoad/dxup) – A d3d9 and d3d10 to d3d11 translation layer.
 - [mod-audio/mod-desktop](https://github.com/mod-audio/mod-desktop) – MOD Audio for the desktop
@@ -2581,7 +2581,7 @@
 - [rundfunkarr/rundfunkarr](https://github.com/rundfunkarr/rundfunkarr)
 - [runtipi/runtipi](https://github.com/runtipi/runtipi) – Runtipi is a homeserver for everyone! One command setup, one click installs for your favorites self-hosted apps. ✨
 - [saalikmubeen/talkhouse](https://github.com/saalikmubeen/talkhouse) – WebRTC based peer to peer voice, video calling and messaging web app build with MERN stack.
-- [sansblues/faceitperf](https://github.com/sansblues/faceitperf) – View any FACEIT player's stats the way HLTV does
+- [sansblues/faceitperf](https://github.com/sansblues/faceitperf) – Your FACEIT stats, HLTV style
 - [seerr-team/seerr](https://github.com/seerr-team/seerr) – Open-source media request and discovery manager for Jellyfin, Plex, and Emby.
 - [seiKiMo-Inc/Laudiolin](https://github.com/seiKiMo-Inc/Laudiolin) – High-quality* music player.
 - [sharknoon/wero-tracker](https://github.com/sharknoon/wero-tracker) – A simple dashboard that shows the adoption of the payment provider Wero by individual banks and online shops
