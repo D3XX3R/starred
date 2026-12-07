@@ -353,7 +353,7 @@
 - [rscustom/rocksmith-custom-song-toolkit](https://github.com/rscustom/rocksmith-custom-song-toolkit) – Custom song toolkit for Rocksmith and Rocksmith 2014
 - [schneidermanuel/TwitchLeecher-Dx](https://github.com/schneidermanuel/TwitchLeecher-Dx) – Twitch Leecher DX - The Broadcast Downloader
 - [scottlerch/HostsFileEditor](https://github.com/scottlerch/HostsFileEditor) – Easily edit and manage the hosts file for Windows
-- [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) – An experimental PlayStation 5 emulator for Windows and Linux
+- [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) – A PlayStation 5 emulator for Windows and Linux.
 - [sp0ok3r/Mercury](https://github.com/sp0ok3r/Mercury) – Mercury is a powerful tool for Steam users built on SteamKit2, offering advanced features for managing accounts, chats, and interactions.
 - [srwi/EverythingToolbar](https://github.com/srwi/EverythingToolbar) – Everything integration for the Windows taskbar.
 - [stayintarkov/StayInTarkov.Client](https://github.com/stayintarkov/StayInTarkov.Client) – An Escape From Tarkov BepInEx module designed to be used with the SPT-Aki with the ultimate goal of "Offline" Coop
@@ -1515,7 +1515,7 @@
 - [Le-Maxime/HA-Addons](https://github.com/Le-Maxime/HA-Addons)
 - [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) – Free and Open Source Machine Translation API. Self-hosted, offline capable and easy to setup.
 - [LooLzzz/docking-station](https://github.com/LooLzzz/docking-station)
-- [LuckyHead11/ViceLauncher](https://github.com/LuckyHead11/ViceLauncher) – Launcher for the public GTA VI PC port projects tracked at portwatch-vi.xyz. Installs, builds and runs them against your own game copy in a separate workspace, with presets, saves and run reports. Windows (WPF) and Linux (GTK 4 + Proton); contains no game files.
+- [LuckyHead11/ViceLauncher](https://github.com/LuckyHead11/ViceLauncher) – Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy in a separate workspace, with presets, saves and run reports. Windows (WPF) and Linux (GTK 4 + Proton); contains no game files.
 - [M4TH1EU/HA-EasyComputerManager](https://github.com/M4TH1EU/HA-EasyComputerManager) – An easy to use HomeAssistant integration to control (dualboot) computers.
 - [Mailu/Mailu](https://github.com/Mailu/Mailu) – Insular email distribution - mail server as Docker images
 - [MalloyDelacroix/DownloaderForReddit](https://github.com/MalloyDelacroix/DownloaderForReddit) – The Downloader for Reddit is a GUI application with some advanced features to extract and download submitted content from reddit.
@@ -1614,7 +1614,6 @@
 - [dalinicus/homeassistant-acinfinity](https://github.com/dalinicus/homeassistant-acinfinity) – AC Infinity integration for Home Assistant for UIS based controllers
 - [daprofiler/DaProfiler](https://github.com/daprofiler/DaProfiler) – DaProfiler is an OSINT tool allowing you to collect certain information about yourself in order to rectify by rgpd requests the traces you may have left on the net. DaProfiler is indeed able to recover: Addresses, Social media accounts, e-mail addresses, mobile / landline number, jobs.
 - [davidusb-geek/emhass](https://github.com/davidusb-geek/emhass) – emhass: Energy Management for Home Assistant, is a Python module designed to optimize your home energy interfacing with Home Assistant.
-- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) – VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 - [decompiler-explorer/decompiler-explorer](https://github.com/decompiler-explorer/decompiler-explorer) – Decompiler Explorer! Compare tools on the forefront of static analysis, now in your web browser!
 - [deepfakes/faceswap](https://github.com/deepfakes/faceswap) – Deepfakes Software For All
 - [deezer/spleeter](https://github.com/deezer/spleeter) – Deezer source separation library including pretrained models.
@@ -2477,7 +2476,7 @@
 - [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) – A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.
 - [flybywiresim/aircraft](https://github.com/flybywiresim/aircraft) – The A32NX & A380X Project are community driven open source projects to create free Airbus aircraft in Microsoft Flight Simulator that are as close to reality as possible.
 - [fmalcher/soundcraft-ui](https://github.com/fmalcher/soundcraft-ui) – Connection library for the Soundcraft Ui Series (Ui12, Ui16, Ui24R) written in JavaScript/TypeScript
-- [fosrl/pangolin](https://github.com/fosrl/pangolin) – Modern networking and security platform providing secure access and connectivity to apps, infrastructure, and AI workloads. Connect and protect your users.
+- [fosrl/pangolin](https://github.com/fosrl/pangolin) – Open-source reverse proxy and VPN replacement built on WireGuard®. Give users access to private apps, servers, and AI models from anywhere, by role, without opening ports.
 - [fredrikburmester/streamystats](https://github.com/fredrikburmester/streamystats) – Streamystats is a statistics service for Jellyfin, providing analytics and data visualization.
 - [frstycodes/sendit](https://github.com/frstycodes/sendit) – A simple p2p file transfer desktop app built with rust and react.
 - [garronej/denoify](https://github.com/garronej/denoify) – 🦕For NPM module authors that would like to support Deno but do not want to write and maintain a port.
@@ -2536,6 +2535,7 @@
 - [mohyware/packet-meter](https://github.com/mohyware/packet-meter) – Cross-platform network traffic monitoring system that can be self-hosted easily.
 - [molvqingtai/WebChat](https://github.com/molvqingtai/WebChat) – 💬 Chat with anyone on any website.
 - [mozzius/graysky](https://github.com/mozzius/graysky) – a bluesky client for ios and android
+- [mrgodhani/raven-reader](https://github.com/mrgodhani/raven-reader) – 📖 All your articles in one place. Beautiful.
 - [muxinc/stream.new](https://github.com/muxinc/stream.new) – The repo for https://stream.new
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) – Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 - [nab138/iloader](https://github.com/nab138/iloader) – User friendly sideloader
@@ -2677,7 +2677,6 @@
 - [bellingcat/osm-search](https://github.com/bellingcat/osm-search) – A user friendly way to search OpenStreetMap data for features in proximity to each other.
 - [bootsie123/F1-Web-Viewer](https://github.com/bootsie123/F1-Web-Viewer) – A simple grid-based web viewer for Formula 1
 - [cioraneanu/firefly-pico](https://github.com/cioraneanu/firefly-pico) – A delightful Firefly III companion web app for effortless transaction tracking
-- [hello-efficiency-inc/raven-reader](https://github.com/hello-efficiency-inc/raven-reader) – 📖 All your articles in one place. Beautiful.
 - [jamiepine/cache-monkey](https://github.com/jamiepine/cache-monkey) – Convert, browse and clear cached images and files. Images you see online are never deleted immediately, unless you delete them of course.  Most desktop apps have a cache directory, not all provide the tools to clear it. CacheMonkey not only lets you purge cache files, but browse and filter through them too.
 - [lissy93/dashy](https://github.com/lissy93/dashy) – 🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!
 - [markterence/discord-quest-completer](https://github.com/markterence/discord-quest-completer) – A Windows desktop application to complete quests on Discord without installing the full actual games. 
