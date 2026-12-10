@@ -637,7 +637,7 @@
 - [Livinglist/Hacki](https://github.com/Livinglist/Hacki) – A highly customizable, open-source Hacker News client.
 - [Merrit/nyrna](https://github.com/Merrit/nyrna) – Suspend games and applications.
 - [MjKey/Mods-Manager-MR](https://github.com/MjKey/Mods-Manager-MR) – Mods Manager for Marvel Rivals
-- [Satellite-im/Uplink](https://github.com/Satellite-im/Uplink) – (Alpha Software) Secure, end-to-end encrypted text, voice and video in one app, written atop Flutter, Dart, WebRTC, iroh and many more awesome projects and protocols.
+- [UplinkMessenger/Uplink](https://github.com/UplinkMessenger/Uplink) – (Alpha Software) Secure, end-to-end encrypted text, voice and video in one app, written atop Flutter, Dart, WebRTC, iroh and many more awesome projects and protocols.
 - [anandnet/Harmony-Music](https://github.com/anandnet/Harmony-Music) – A cross platform App for streaming Music
 - [commetchat/commet](https://github.com/commetchat/commet) – Your space to connect
 - [cypherstack/stack_wallet](https://github.com/cypherstack/stack_wallet) – Stack Wallet, a multicoin, cryptocurrency wallet
@@ -1063,7 +1063,7 @@
 - [cracker0dks/CaptchaSolver](https://github.com/cracker0dks/CaptchaSolver) – JDownload 2 Offline Captcha Solver
 - [dane-9/Streamline-Workshop-Downloader](https://github.com/dane-9/Streamline-Workshop-Downloader) – Streamline - A Modern Steam Workshop Downloader
 - [debloper/xplex](https://github.com/debloper/xplex) – The renaissance will be multi-streamed LIVE—with xplex!
-- [deepch/RTSPtoWeb](https://github.com/deepch/RTSPtoWeb) – RTSP Stream to WebBrowser
+- [deepch/RTSPtoWeb](https://github.com/deepch/RTSPtoWeb) – RTSP cameras in a browser as MSE, WebRTC, or HLS. One Go binary, no ffmpeg or GStreamer.
 - [dessant/buster](https://github.com/dessant/buster) – Captcha solver extension for humans, available for Chrome, Edge and Firefox
 - [dhowe/AdNauseam](https://github.com/dhowe/AdNauseam) – AdNauseam: Fight back against advertising surveillance
 - [discord-modifications/better-discord-plugins](https://github.com/discord-modifications/better-discord-plugins) – A collection of my BetterDiscord plugins.
@@ -2603,7 +2603,7 @@
 - [thomasnordquist/MQTT-Explorer](https://github.com/thomasnordquist/MQTT-Explorer) – An all-round MQTT client that provides a structured topic overview
 - [timcole/sugma](https://github.com/timcole/sugma) – 🥜 Short URLs Get More Attention - Yet Another URL Shortener...
 - [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) – There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. 
-- [tone-3000/neural-amp-modeler-wasm](https://github.com/tone-3000/neural-amp-modeler-wasm) – NAM DSP on the Web
+- [tone-3000/nam-wasm](https://github.com/tone-3000/nam-wasm) – NAM DSP on the Web
 - [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) – Share files nearby and beyond. 
 - [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive) – An advanced calendar card for Home Assistant Lovelace.
 - [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) – Trigger.dev – build and deploy durable AI agents and workflows
