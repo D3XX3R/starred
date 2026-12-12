@@ -1736,7 +1736,7 @@
 - [snazzybean/roommind](https://github.com/snazzybean/roommind) – Intelligent room climate control for Home Assistant — self-learning MPC, proportional valve control, solar gain modeling
 - [soylent/offstream](https://github.com/soylent/offstream) – Personal twitch stream recorder
 - [spa1teN/Tausendsassa](https://github.com/spa1teN/Tausendsassa) – Multi-purpose Discord bot — RSS/Reddit/Bluesky feeds with CV2 embeds, interactive world map with 3D globe, iCal calendar sync, moderation logging, feedback system, and web admin dashboard.
-- [sparklost/endcord](https://github.com/sparklost/endcord) – The most feature rich Discord TUI client.
+- [sparklost/donacord](https://github.com/sparklost/donacord) – The most feature rich Discord/Fluxer/Spacebar TUI client.
 - [sparkyniner/DRISH-X-Satellite-powered-freight-intelligence-](https://github.com/sparkyniner/DRISH-X-Satellite-powered-freight-intelligence-) – Detect, count, and track truck traffic on any highway on Earth using nothing but free Sentinel-2 imagery and a browser.
 - [starman-tech/Mousepods](https://github.com/starman-tech/Mousepods) – Your AirPods are a mouse: AirPods 3 head tracking on Linux, and the first public documentation of Apple RemoteHID (HID over AACP)
 - [stewartmcgown/uds](https://github.com/stewartmcgown/uds) – 📀 Unlimited Google Drive Storage by splitting binary files into base64
@@ -1988,6 +1988,7 @@
 - [howardwu/wagyu](https://github.com/howardwu/wagyu) – A Rust library for generating cryptocurrency wallets
 - [http-rs/tide](https://github.com/http-rs/tide) – Fast and friendly HTTP server framework for async Rust
 - [httpmock/httpmock](https://github.com/httpmock/httpmock) – HTTP mocking library for Rust
+- [hydralauncher/hydra](https://github.com/hydralauncher/hydra) – Hydra Launcher is an open-source gaming platform created to be the single tool that you need
 - [iByteABit256/Vivace](https://github.com/iByteABit256/Vivace) – Command line tool to download songs from Youtube
 - [iDescriptor/iDescriptor](https://github.com/iDescriptor/iDescriptor) – privacy-first, open-source and free idevice management tool written in Rust and Qt
 - [iced-rs/iced](https://github.com/iced-rs/iced) – A cross-platform GUI library for Rust, inspired by Elm
@@ -2038,7 +2039,7 @@
 - [mdonoughe/streamdeck-rs](https://github.com/mdonoughe/streamdeck-rs) – Unofficial Stream Deck SDK for Rust
 - [medusalix/FreeMDU](https://github.com/medusalix/FreeMDU) – Open hardware and software tools for communicating with Miele appliances via their optical diagnostic interface
 - [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) – A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.
-- [meteroid-oss/meteroid](https://github.com/meteroid-oss/meteroid) – Open-source Pricing and Billing Infrastructure 🚀 Subscription management, Invoicing, Pricing, Usage-based billing, Cost limiting, Grandfathering, Experiments, Revenue analytics & Actionable insights 
+- [meteroid-oss/meteroid](https://github.com/meteroid-oss/meteroid) – Meteroid is an open-source billing platform for usage-based, subscription and hybrid pricing: metering, plans, credits, quotes, invoicing and payments. Self-host it or use Meteroid Cloud.
 - [microsoft/openvmm](https://github.com/microsoft/openvmm) – Home of OpenVMM and OpenHCL
 - [microsoft/windows-rs](https://github.com/microsoft/windows-rs) – Rust for Windows
 - [mingue/journal-viewer](https://github.com/mingue/journal-viewer) – Visualize your systemd logs with filters, themes... built on Rust & Vue
@@ -2493,7 +2494,6 @@
 - [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) – Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia
 - [howardchung/watchparty](https://github.com/howardchung/watchparty) – WatchParty: Watch anything together in-sync with your friends
 - [hsr88/mouzi](https://github.com/hsr88/mouzi) – A free, privacy-first automatic file organizer that quietly sorts your Downloads folder from the system tray.
-- [hydralauncher/hydra](https://github.com/hydralauncher/hydra) – Hydra Launcher is an open-source gaming platform created to be the single tool that you need
 - [iam4x/bobarr](https://github.com/iam4x/bobarr) – 🍿 The all-in-one alternative for Sonarr, Radarr, Jackett... with a VPN and running in docker
 - [idaho/hassio-trash-card](https://github.com/idaho/hassio-trash-card) – TrashCard - indicates what type of trash will be picked up next based on your calendar entries 🗑️
 - [ido-pluto/my-folder-online](https://github.com/ido-pluto/my-folder-online) – WebApp to share files peer-to-peer
