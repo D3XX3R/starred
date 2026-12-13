@@ -23,7 +23,6 @@
 - [Dockerfile](#dockerfile)
 - [Elixir](#elixir)
 - [Erlang](#erlang)
-- [Fluent](#fluent)
 - [GDScript](#gdscript)
 - [GLSL](#glsl)
 - [Game Maker Language](#game-maker-language)
@@ -160,6 +159,7 @@
 - [fontforge/fontforge](https://github.com/fontforge/fontforge) – Free (libre) font editor for Windows, Mac OS X and GNU+Linux
 - [free-audio/clap](https://github.com/free-audio/clap) – Audio Plugin API
 - [gurnec/HashCheck](https://github.com/gurnec/HashCheck) – HashCheck Shell Extension for Windows with added SHA2, SHA3, and multithreading; originally from code.kliu.org
+- [hadobedo/FruitBasket](https://github.com/hadobedo/FruitBasket) – App store and SDK for the GTA VI iFruit phone (PS5)
 - [henrypp/memreduct](https://github.com/henrypp/memreduct) – Lightweight real-time memory management application to monitor and clean system memory on your computer.
 - [henrypp/simplewall](https://github.com/henrypp/simplewall) – Simple tool to configure Windows Filtering Platform (WFP) which can configure network activity on your computer.
 - [hfiref0x/DSEFix](https://github.com/hfiref0x/DSEFix) – Windows x64 Driver Signature Enforcement Overrider
@@ -679,12 +679,6 @@
 ## Erlang
 
 - [silviucpp/ezstd](https://github.com/silviucpp/ezstd) – Zstd binding for Erlang
-
-<div id="fluent"></div>
-
-## Fluent
-
-- [qarmin/czkawka](https://github.com/qarmin/czkawka) – Multi functional app to find duplicates, empty folders, similar images etc.
 
 <div id="gdscript"></div>
 
@@ -2079,6 +2073,7 @@
 - [pyrohost/clavis](https://github.com/pyrohost/clavis) – A Rust library for secure, encrypted communication over asynchronous streams
 - [pythonlover02/volt-gui](https://github.com/pythonlover02/volt-gui) – My AMD Adrenaline / NVIDIA Settings Linux Alternative
 - [pythops/kudu](https://github.com/pythops/kudu) – 📦  TUI for creating and managing virtual machines on Linux
+- [qarmin/czkawka](https://github.com/qarmin/czkawka) – Multi functional app to find duplicates, empty folders, similar images etc.
 - [qdrant/qdrant](https://github.com/qdrant/qdrant) – Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/
 - [quietvoid/dovi_tool](https://github.com/quietvoid/dovi_tool) – dovi_tool is a CLI tool combining multiple utilities for working with Dolby Vision.
 - [quincy-rs/quincy](https://github.com/quincy-rs/quincy) – Post-quantum QUIC-based VPN
