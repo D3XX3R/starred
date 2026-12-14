@@ -177,7 +177,6 @@
 - [mxhm11cr/LinuxRunner](https://github.com/mxhm11cr/LinuxRunner) – Run ARM64 Linux userspace and desktop applications on iPhone and iPad.
 - [nowrep/obs-vkcapture](https://github.com/nowrep/obs-vkcapture) – OBS Linux Vulkan/OpenGL game capture
 - [obsproject/obs-studio](https://github.com/obsproject/obs-studio) – OBS Studio - Free and open source software for live streaming and screen recording
-- [optiscaler/OptiScaler](https://github.com/optiscaler/OptiScaler) – OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.
 - [osqzss/gps-sdr-sim](https://github.com/osqzss/gps-sdr-sim) – Software-Defined GPS Signal Simulator
 - [palera1n/palera1n](https://github.com/palera1n/palera1n) – Jailbreak for A8 through A11, T2 devices, on iOS/iPadOS/tvOS 15.0, bridgeOS 5.0 and higher.
 - [phoboslab/qoi](https://github.com/phoboslab/qoi) – The “Quite OK Image Format” for fast, lossless image compression
@@ -534,6 +533,7 @@
 - [obsproject/obs-browser](https://github.com/obsproject/obs-browser) – CEF-based OBS Studio browser plugin
 - [opencma/LightHost](https://github.com/opencma/LightHost) – A simple VST/AU, crossplatform host for OS X, Windows, and Linux that sits in the menubar.
 - [opentrack/opentrack](https://github.com/opentrack/opentrack) – Head tracking software for MS Windows, Linux, and Apple OSX
+- [optiscaler/OptiScaler](https://github.com/optiscaler/OptiScaler) – OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.
 - [ossrs/srs](https://github.com/ossrs/srs) – SRS is a simple, high-performance, AI-driven real-time media server supporting RTMP, WebRTC, HLS, HTTP-FLV, HTTP-TS, SRT, MPEG-DASH, and GB28181, with codec support for H.264, H.265, AV1, VP9, AAC, Opus, and G.711.
 - [ouwou/acheron](https://github.com/ouwou/acheron) –  An alternative Discord client with voice support made with C++ and Qt 6 Widgets
 - [phandasm/waveform](https://github.com/phandasm/waveform) – Audio spectral analysis plugin for OBS
@@ -747,7 +747,6 @@
 - [ajayd-san/gomanagedocker](https://github.com/ajayd-san/gomanagedocker) – TUI tool to manage your docker images, containers and volumes 🚀
 - [akiver/cs-demo-analyzer](https://github.com/akiver/cs-demo-analyzer) – Analyze and extract data from Counter-Strike demos.
 - [alpkeskin/mosint](https://github.com/alpkeskin/mosint) – An automated e-mail OSINT tool
-- [alyraffauf/switchyard](https://github.com/alyraffauf/switchyard) – Rules-based browser gateway and link redirector.
 - [amnezia-vpn/amneziawg-go](https://github.com/amnezia-vpn/amneziawg-go) – AmneziaWG VPN protocol
 - [aquasecurity/trivy](https://github.com/aquasecurity/trivy) – Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
 - [asdf-vm/asdf](https://github.com/asdf-vm/asdf) – Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more
@@ -969,7 +968,7 @@
 - [meza/SoundsBeGone](https://github.com/meza/SoundsBeGone) – A Minecraft Mod for muting specific sounds you don't want to hear. (Great for Misophonia)
 - [mircokroon/minecraft-world-downloader](https://github.com/mircokroon/minecraft-world-downloader) – Download Minecraft worlds, extend server's render distance. 1.12.2 - 1.21
 - [mt1006/mc-ar-mod](https://github.com/mt1006/mc-ar-mod) – Asynchronous reprojection in Minecraft
-- [prometheusreengineering/minecraft-essential](https://github.com/prometheusreengineering/minecraft-essential) – The Prometheus' patch for Essential Mod.
+- [prometheusreengineering/minecraft-essential](https://github.com/prometheusreengineering/minecraft-essential) – A Prometheus patch for Essential Mod that unlocks every cosmetic and emote in your game, including legacy ones Essential no longer sells.
 - [questdb/questdb](https://github.com/questdb/questdb) – QuestDB is a high performance, open-source, time-series database
 - [rfresh2/ZenithProxy](https://github.com/rfresh2/ZenithProxy) – 2b2t minecraft proxy / bot
 - [sakura-ryoko/malilib](https://github.com/sakura-ryoko/malilib) – Library mod for masa's client-side Minecraft mods
@@ -989,6 +988,7 @@
 
 - [0x41c/invisible-chat](https://github.com/0x41c/invisible-chat) – A cool Powercord plugin
 - [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) – Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
+- [ActivityWatch/aw-watcher-web](https://github.com/ActivityWatch/aw-watcher-web) – Browser watcher for ActivityWatch
 - [Alex313031/apple-music-desktop](https://github.com/Alex313031/apple-music-desktop) – An Electron app that provides a native Apple Music experience for Linux & Windows.
 - [Alex313031/quark-player](https://github.com/Alex313031/quark-player) – An Electron based Web Video Services Player, supporting Netflix, Youtube, Twitch, Floatplane, Hulu and More!
 - [AmoebeLabs/swiss-army-knife-card](https://github.com/AmoebeLabs/swiss-army-knife-card) – The versatile custom Swiss Army Knife card for Home Assistant allows you to create your unique visualization using several graphical tools, styling options and animations.
@@ -1314,6 +1314,7 @@
 - [NVIDIAGameWorks/rtx-remix](https://github.com/NVIDIAGameWorks/rtx-remix) – Combined repo for the RTX-Remix runtime and toolkit
 - [OliTechFR/Discovarr](https://github.com/OliTechFR/Discovarr) – A list of all the *arr apps that are out there in the world, like Sonarr, Radarr, etc.
 - [PCJones/usenet-guide](https://github.com/PCJones/usenet-guide) – Ein deutscher Einsteiger-Guide für das Usenet
+- [PrivSec-dev/banking-apps-compat-report](https://github.com/PrivSec-dev/banking-apps-compat-report) – Report and track banking app compatibility with GrapheneOS, including which workarounds may be required.
 - [Purp1eDuck2008/Liquid-GRUB](https://github.com/Purp1eDuck2008/Liquid-GRUB) – Liquid Glass GRUB
 - [Rem0o/FanControl.Releases](https://github.com/Rem0o/FanControl.Releases) – This is the release repository for Fan Control, a highly customizable fan controlling software for Windows.
 - [Ryhon0/awesome-sbox](https://github.com/Ryhon0/awesome-sbox) – Cool open-source S&Box projects
@@ -1337,7 +1338,6 @@
 - [catppuccin/grub](https://github.com/catppuccin/grub) – 🌕 Soothing pastel theme for Grub2 & Ventoy
 - [coffeerhyder/YouTube-alternative-Clients-and-Frontends-overview](https://github.com/coffeerhyder/YouTube-alternative-Clients-and-Frontends-overview) – Overview of alternative YouTube Clients and Frontends
 - [danoctavian/awesome-anti-censorship](https://github.com/danoctavian/awesome-anti-censorship) – curated list of open-source anti-censorship tools
-- [denolib/awesome-deno](https://github.com/denolib/awesome-deno) – Curated list of awesome things related to Deno
 - [enaqx/awesome-react](https://github.com/enaqx/awesome-react) – A collection of awesome things regarding React ecosystem
 - [evcc-io/hassio-addon](https://github.com/evcc-io/hassio-addon) – Hass.io add-on for EVCC
 - [flathub/org.freedesktop.LinuxAudio.Plugins.NeuralAmpModeler](https://github.com/flathub/org.freedesktop.LinuxAudio.Plugins.NeuralAmpModeler)
@@ -1899,6 +1899,7 @@
 - [aleo-labs-protocol/snarkOS](https://github.com/aleo-labs-protocol/snarkOS) – A Decentralized Operating System for ZK Applications
 - [aleo-labs-protocol/snarkVM](https://github.com/aleo-labs-protocol/snarkVM) – A zkVM for Decentralized Private Computations (DPC)
 - [alvr-org/ALVR](https://github.com/alvr-org/ALVR) – Stream VR games from your PC to your headset via Wi-Fi
+- [alyraffauf/switchyard](https://github.com/alyraffauf/switchyard) – Rules-based browser gateway and link redirector.
 - [am-will/limux](https://github.com/am-will/limux) – GPU-accelerated terminal multiplexer for Linux
 - [anglerud/interiris](https://github.com/anglerud/interiris) – Internet quality monitor
 - [aramperes/onetun](https://github.com/aramperes/onetun) – User space WireGuard port-forward in Rust
@@ -2050,7 +2051,7 @@
 - [niri-wm/niri](https://github.com/niri-wm/niri) – A scrollable-tiling Wayland compositor.
 - [not-matthias/obs-rs](https://github.com/not-matthias/obs-rs) – Capture frames of any game using OBS. 
 - [nushell/nushell](https://github.com/nushell/nushell) – A new type of shell
-- [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)
+- [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) – Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility
 - [o2sh/onefetch](https://github.com/o2sh/onefetch) – Command-line Git information tool
 - [obdev/littlesnitch-linux](https://github.com/obdev/littlesnitch-linux) – Open Source components of Little Snitch for Linux
 - [obhq/obliteration](https://github.com/obhq/obliteration) – Experimental free and open-source PlayStation 4 kernel
@@ -2318,7 +2319,6 @@
 
 - [0010aor/FlashNotes](https://github.com/0010aor/FlashNotes)
 - [4gray/iptvnator](https://github.com/4gray/iptvnator) – :tv: Cross-platform IPTV player application with multiple features, such as support of m3u and m3u8 playlists, favorites, TV guide, TV archive/catchup and more.
-- [ActivityWatch/aw-watcher-web](https://github.com/ActivityWatch/aw-watcher-web) – Browser watcher for ActivityWatch
 - [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) – Network-wide ads & trackers blocking DNS server
 - [AdventDevInc/kudu](https://github.com/AdventDevInc/kudu) – Free Windows, Mac and Linux cleaner, scanner, and more.
 - [AlexGustafsson/homebridge-wol](https://github.com/AlexGustafsson/homebridge-wol) – A Wake on Lan plugin for Homebridge
@@ -2437,7 +2437,7 @@
 - [beekeeper-studio/beekeeper-studio](https://github.com/beekeeper-studio/beekeeper-studio) – Modern and easy to use database GUI & SQL client for MySQL, Postgres, SQLite, SQL Server, ClickHouse, and more. Linux, MacOS, and Windows.
 - [bitsocialnet/seedit](https://github.com/bitsocialnet/seedit) – A decentralized Reddit alternative
 - [blinkospace/blinko](https://github.com/blinkospace/blinko) – An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .
-- [browserless/browserless](https://github.com/browserless/browserless) – Deploy headless browsers in Docker. Run on our cloud or bring your own. Free for non-commercial uses.
+- [browserless/browserless](https://github.com/browserless/browserless) – Self-hosted headless browsers in Docker for Puppeteer, Playwright and AI agents. Or use our cloud.
 - [bunny-mod/Bunny](https://github.com/bunny-mod/Bunny) – A Discord mobile app client modification.
 - [cameraui/camera.ui](https://github.com/cameraui/camera.ui) – Local-first camera and NVR platform. Every camera you own. One app.
 - [camila314/vencord-KeywordNotify](https://github.com/camila314/vencord-KeywordNotify) – Vencord third-party plugin to "ping" the user if a message matches custom regular expressions
@@ -2456,6 +2456,7 @@
 - [cs01/gdbgui](https://github.com/cs01/gdbgui) – Browser-based frontend to gdb (gnu debugger). Add breakpoints, view the stack, visualize data structures, and more in C, C++, Go, Rust, and Fortran. Run gdbgui from the terminal and a new tab will open in your browser.
 - [dandanthedev/littletinystorage](https://github.com/dandanthedev/littletinystorage)
 - [deadlock-mod-manager/deadlock-mod-manager](https://github.com/deadlock-mod-manager/deadlock-mod-manager) – A mod manager for the Valve game Deadlock.
+- [denolib/awesome-deno](https://github.com/denolib/awesome-deno) – Curated list of awesome things related to Deno
 - [denosaurs/denon](https://github.com/denosaurs/denon) – 👀 Monitor any changes in your Deno application and automatically restart.
 - [denysdovhan/vacuum-card](https://github.com/denysdovhan/vacuum-card) – Vacuum cleaner card for Home Assistant Lovelace UI
 - [diced/zipline](https://github.com/diced/zipline) – A ShareX/file upload server that is easy to use, packed with features, and with an easy setup!
