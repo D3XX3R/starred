@@ -746,7 +746,7 @@
 - [aceberg/WatchYourLAN](https://github.com/aceberg/WatchYourLAN) – Lightweight network IP scanner written in Go. With notifications, history, export to Grafana
 - [ajayd-san/gomanagedocker](https://github.com/ajayd-san/gomanagedocker) – TUI tool to manage your docker images, containers and volumes 🚀
 - [akiver/cs-demo-analyzer](https://github.com/akiver/cs-demo-analyzer) – Analyze and extract data from Counter-Strike demos.
-- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) – An automated e-mail OSINT tool
+- [alpkeskin/mosint](https://github.com/alpkeskin/mosint) – Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.
 - [amnezia-vpn/amneziawg-go](https://github.com/amnezia-vpn/amneziawg-go) – AmneziaWG VPN protocol
 - [aquasecurity/trivy](https://github.com/aquasecurity/trivy) – Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
 - [asdf-vm/asdf](https://github.com/asdf-vm/asdf) – Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more
@@ -2020,7 +2020,6 @@
 - [linebender/druid](https://github.com/linebender/druid) – A data-first Rust-native UI design toolkit. 
 - [lissy93/AdGuardian-Term](https://github.com/lissy93/AdGuardian-Term) – 🛡️ Terminal-based, real-time traffic monitoring and statistics for your AdGuard Home instance
 - [liveask/liveask](https://github.com/liveask/liveask) – A one-stop solution for moderating discussions and Q&As.
-- [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem)
 - [louis-e/arnis](https://github.com/louis-e/arnis) – Generate any location from the real world in Minecraft with a high level of detail.
 - [lsk569937453/Spire](https://github.com/lsk569937453/Spire) – The High Performance Proxy/Load Balancer
 - [luleyleo/clapgrep](https://github.com/luleyleo/clapgrep) – Search through all your files
@@ -2197,7 +2196,7 @@
 - [IAmStoxe/wirehole](https://github.com/IAmStoxe/wirehole) – WireHole is a combination of WireGuard, Pi-hole, and Unbound in a docker-compose project with the intent of enabling users to quickly and easily create a personally managed full or split-tunnel WireGuard VPN with ad blocking capabilities thanks to Pi-hole, and DNS caching, additional privacy options, and upstream providers via Unbound.
 - [IainKay/ram-altman](https://github.com/IainKay/ram-altman) – Monitors your RAM and reports any "quite terrible" unused capacity directly to the CEO of OpenAI.
 - [IlanCosman/tide](https://github.com/IlanCosman/tide) – 🌊 The ultimate Fish prompt.
-- [InfinityLoop1308/PipePipe](https://github.com/InfinityLoop1308/PipePipe) – An open-source Android app to let you browse YouTube and other services freely. 
+- [InfinityLoop1308/PipePipe](https://github.com/InfinityLoop1308/PipePipe) – An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.
 - [JakubSzark/wardogs-elytra-proton-fix](https://github.com/JakubSzark/wardogs-elytra-proton-fix) – A fix regarding elytra and proton for wardogs playtest
 - [Lxtharia/minegrub-theme](https://github.com/Lxtharia/minegrub-theme) – A Grub Theme in the style of Minecraft!
 - [MatthewVance/unbound-docker-rpi](https://github.com/MatthewVance/unbound-docker-rpi) – Run Unbound with latest version of OpenSSL on Raspberry Pi with Docker.
