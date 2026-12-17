@@ -345,7 +345,7 @@
 - [openbullet/OpenBullet2](https://github.com/openbullet/OpenBullet2) – OpenBullet reinvented
 - [pearlxcore/PS5PKGTool](https://github.com/pearlxcore/PS5PKGTool) – A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.
 - [porrasm/csgo-chat-gpt](https://github.com/porrasm/csgo-chat-gpt) – ChatGPT integrated into CS:GO chat.
-- [raynedotstudio/Rise-Media-Player](https://github.com/raynedotstudio/Rise-Media-Player) – Core Media Player of the Rise Media suite of applications. Built in WinUI 3 and for the Windows App SDK.
+- [raynedotstudio/rise-player-windows](https://github.com/raynedotstudio/rise-player-windows) – Core Media Player of the Rise Media suite of applications. Built in WinUI 3 and for the Windows App SDK.
 - [recyclarr/recyclarr](https://github.com/recyclarr/recyclarr) – Automatically sync TRaSH Guides to your Sonarr and Radarr instances
 - [redcode-labs/easyWSL](https://github.com/redcode-labs/easyWSL) – Create WSL distros based on Docker Images.
 - [robvdpol/RaceControl](https://github.com/robvdpol/RaceControl) – Race Control is a standalone, open source F1TV client for Windows, written in C# on the .NET platform.
@@ -508,7 +508,7 @@
 - [limo-app/limo](https://github.com/limo-app/limo) – A simple Qt based mod manager
 - [luanti-org/luanti](https://github.com/luanti-org/luanti) – Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation
 - [m4dEngi/RemotePlayWhatever](https://github.com/m4dEngi/RemotePlayWhatever) – Tiny application that lets you force remote play together any game you have in your steam library including non-steam ones.
-- [maj113/MaiCord](https://github.com/maj113/MaiCord) – Lightweight native Discord client for Windows and Linux. C++23 with Direct3D 11 and OpenGL ES, no Electron, ~6.3 MB. Voice with E2EE, plugins and themes.
+- [maj113/MaiCord](https://github.com/maj113/MaiCord) – Lightweight native Discord client for Windows, Linux and Android (experimental). Written from scratch in C++ and drawn on the GPU with Direct3D 11 and OpenGL ES: no Electron, one ~6 MB program. Voice and video with end-to-end encryption, Go Live, themes, GPU effects and plugins. Unofficial.
 - [marco-calautti/DeltaPatcher](https://github.com/marco-calautti/DeltaPatcher) – Delta Patcher is a GUI software that is able to create and apply xdelta patches.
 - [martinrotter/rssguard](https://github.com/martinrotter/rssguard) – Feed reader (podcast player, basic XMPP client and also Gemini protocol client) which supports RSS/ATOM/JSON and many web-based feed services.
 - [maximegmd/CyberEngineTweaks](https://github.com/maximegmd/CyberEngineTweaks) – Cyberpunk 2077 tweaks, hacks and scripting framework
@@ -1511,7 +1511,7 @@
 - [Le-Maxime/HA-Addons](https://github.com/Le-Maxime/HA-Addons)
 - [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) – Free and Open Source Machine Translation API. Self-hosted, offline capable and easy to setup.
 - [LooLzzz/docking-station](https://github.com/LooLzzz/docking-station)
-- [LuckyHead11/ViceLauncher](https://github.com/LuckyHead11/ViceLauncher) – Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy in a separate workspace, with presets, saves and run reports. Windows (WPF) and Linux (GTK 4 + Proton); contains no game files.
+- [LuckyHead11/ViceLauncher](https://github.com/LuckyHead11/ViceLauncher) – Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy, with a built-in Mods tab (PortWatch catalogue, per-port installs, launch with or without mods), presets, saves and run reports. Windows (WPF) and Linux (GTK 4 + Proton); contains no game files.
 - [M4TH1EU/HA-EasyComputerManager](https://github.com/M4TH1EU/HA-EasyComputerManager) – An easy to use HomeAssistant integration to control (dualboot) computers.
 - [Mailu/Mailu](https://github.com/Mailu/Mailu) – Insular email distribution - mail server as Docker images
 - [MalloyDelacroix/DownloaderForReddit](https://github.com/MalloyDelacroix/DownloaderForReddit) – The Downloader for Reddit is a GUI application with some advanced features to extract and download submitted content from reddit.
@@ -1974,7 +1974,7 @@
 - [griffi-gh/kubi](https://github.com/griffi-gh/kubi) – Multithreaded voxel engine with multiplayer networking based on wgpu (a.k.a another attempt at ripping off Minecraft)
 - [guibeira/wakezilla](https://github.com/guibeira/wakezilla) – A simple Wake-on-LAN & reverse proxy toolkit — wake, route, and control your machines from anywhere. 🦖   
 - [hacknus/serial-monitor-rust](https://github.com/hacknus/serial-monitor-rust) – A cross-platform serial monitor/plotter written entirely in rust.
-- [harlanc/xiu](https://github.com/harlanc/xiu) –  A simple,high performance and secure live media server in pure Rust (SRT/RTMP[cluster]/RTSP/WebRTC[whip/whep]/HTTP-FLV/HLS/Media Over Quic).🦀
+- [harlanc/xiu](https://github.com/harlanc/xiu) – A simple,high performance and secure live media server in pure Rust (SRT/RTMP[cluster]/RTSP/WebRTC[whip/whep]/HTTP-FLV/HLS/Media-Over-Quic).🦀
 - [hartwork/rust-for-it](https://github.com/hartwork/rust-for-it) – :crab: Wait for one or more services (TCP ports) to be available before executing a command; Rust version of wait-for-it
 - [hedonhermdev/tune-prism](https://github.com/hedonhermdev/tune-prism)
 - [helix-editor/helix](https://github.com/helix-editor/helix) – A post-modern modal text editor.
