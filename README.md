@@ -141,7 +141,7 @@
 - [Ralim/IronOS](https://github.com/Ralim/IronOS) – Open Source Soldering Iron firmware
 - [SiloCityLabs/esp32-airtap](https://github.com/SiloCityLabs/esp32-airtap) – Compilation of AC Infinity Vent custom pcbs
 - [TarlogicSecurity/ESP32-Bluetooth-Reversing](https://github.com/TarlogicSecurity/ESP32-Bluetooth-Reversing)
-- [Unixcraft-Studios/X3Dctl](https://github.com/Unixcraft-Studios/X3Dctl) – X3Dctl is a lightweight Linux CLI utility for AMD X3D processors that enables deterministic mode control, CCD-aware process affinity, and predictable workload isolation.
+- [Unixcraft-Studios/X3Dctl](https://github.com/Unixcraft-Studios/X3Dctl) – X3Dctl is a lightweight Linux CLI utility for AMD processors that enables deterministic X3D mode toggle control, CCD-aware process affinity, and predictable workload isolation.
 - [ValdikSS/GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) – GoodbyeDPI — Deep Packet Inspection circumvention utility (for Windows)
 - [Zelda64Recomp/Zelda64Recomp](https://github.com/Zelda64Recomp/Zelda64Recomp) – Static recompilation of Majora's Mask (and soon Ocarina of Time) for PC (Windows/Linux/Mac)
 - [ZiZc3/VI-Patch](https://github.com/ZiZc3/VI-Patch) – VI patches for PS5
@@ -441,6 +441,7 @@
 - [ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope) – SteamOS session compositing window manager
 - [ValveSoftware/steam-audio](https://github.com/ValveSoftware/steam-audio) – Steam Audio
 - [VirtualDrivers/Virtual-Display-Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver) – Add virtual monitors to your windows 10/11 device! Works with VR, OBS, Sunshine, and/or any desktop sharing software.
+- [VoylinsGamedevJourney/gozen](https://github.com/VoylinsGamedevJourney/gozen) – This project moved to https://codeberg.org/gozen/gozen. The minimalistic video editor made with Godot.
 - [WerWolv/ImHex](https://github.com/WerWolv/ImHex) – 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.
 - [WinDurango/WinDurango](https://github.com/WinDurango/WinDurango) – The world's first Xbox One compatibility layer for Windows.
 - [XorTroll/emuiibo](https://github.com/XorTroll/emuiibo) – Virtual amiibo (amiibo emulation) system for Nintendo Switch
@@ -687,7 +688,6 @@
 - [Orama-Interactive/Pixelorama](https://github.com/Orama-Interactive/Pixelorama) – Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize your pixel-perfect dreams with a vast toolbox of features. Available on Windows, Linux, macOS and the Web!
 - [RodZill4/material-maker](https://github.com/RodZill4/material-maker) – A procedural textures authoring and 3D model painting tool based on the Godot game engine
 - [V-Sekai/v-sekai-game](https://github.com/V-Sekai/v-sekai-game) – Open-source VR socials
-- [VoylinsGamedevJourney/gozen](https://github.com/VoylinsGamedevJourney/gozen) – This project moved to https://codeberg.org/gozen/gozen. The minimalistic video editor made with Godot.
 - [arthiee4/RiotSwitcher](https://github.com/arthiee4/RiotSwitcher) – Riot Switcher is a multi-account launcher for Riot Games (starting with League of Legends), allowing users to manage multiple accounts easily.
 - [mbrlabs/Lorien](https://github.com/mbrlabs/Lorien) – Infinite canvas drawing/whiteboarding app for Windows, Linux and macOS. Made with Godot.
 
