@@ -284,7 +284,7 @@
 - [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) – A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets.
 - [Tyrrrz/DiscordChatExporter](https://github.com/Tyrrrz/DiscordChatExporter) – Saves Discord chat logs to a file
 - [Valour-Software/Valour](https://github.com/Valour-Software/Valour) – Valour is bringing communities into the future with unique features, blazing performance, and respect for users.
-- [ValveResourceFormat/ValveResourceFormat](https://github.com/ValveResourceFormat/ValveResourceFormat) – Source 2 Viewer is an all-in-one tool to browse VPK archives, view, extract, and decompile Source 2 assets, including maps, models, materials, textures, sounds, and more.
+- [ValveResourceFormat/ValveResourceFormat](https://github.com/ValveResourceFormat/ValveResourceFormat) – Source 2 Viewer (S2V) is an all-in-one tool to browse VPK archives, view, extract, and decompile Source 2 assets, including maps, models, materials, textures, sounds, and more.
 - [Valyreon/Subloader](https://github.com/Valyreon/Subloader) – Subloader is a subtitle downloader that enables you to quickly find and download subtitles for your video files.
 - [WFCD/WFinfo](https://github.com/WFCD/WFinfo) – :computer: A fissure Companion App for Warframe
 - [Whisparr/Whisparr](https://github.com/Whisparr/Whisparr)
@@ -1557,7 +1557,7 @@
 - [TwitchIO/TwitchIO](https://github.com/TwitchIO/TwitchIO) – A fully featured, powerful async Python library for the Twitch API and EventSub.
 - [Unidata/MetPy](https://github.com/Unidata/MetPy) – MetPy is a collection of tools in Python for reading, visualizing and performing calculations with weather data.
 - [Vann-Dev/proxy-list](https://github.com/Vann-Dev/proxy-list) – List of public proxies, and checked to some domain like Google, Facebook, Twitter
-- [Vnnc1/MK8-online](https://github.com/Vnnc1/MK8-online) – Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.
+- [Vnnc1/MK8-online](https://github.com/Vnnc1/MK8-online) – Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.
 - [Vortitron/energy-sensor-generator](https://github.com/Vortitron/energy-sensor-generator) – Add kWh sensors to HA
 - [Warths/Rocksmith-Scene-Switcher](https://github.com/Warths/Rocksmith-Scene-Switcher) – Rocksmith 2014 scene switcher for OBS
 - [Windows200000/TwitchDropsMiner-updated](https://github.com/Windows200000/TwitchDropsMiner-updated) – This was an app that allows you to AFK mine timed Twitch drops, with automatic drop claiming and channel switching.
@@ -1859,7 +1859,7 @@
 - [PhilipK/BoilR](https://github.com/PhilipK/BoilR) – Synchronize games from other platforms into your Steam library
 - [PixelP4radise/house_simulator_rust](https://github.com/PixelP4radise/house_simulator_rust) – A Rust adaptation of a School Project meant to be done in C++ with ncurses
 - [Pumpkin-MC/Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) – Empowering everyone to host fast and efficient Minecraft servers
-- [Quozul/PicoLimbo](https://github.com/Quozul/PicoLimbo) – A lightweight Minecraft server written from scratch in Rust supporting Minecraft versions from 1.7.2 up to 26.3.
+- [Quozul/PicoLimbo](https://github.com/Quozul/PicoLimbo) – A lightweight Minecraft server written from scratch in Rust supporting Minecraft versions from 1.7.2 up to 26.4.1.
 - [RVC-Project/obs-rvc](https://github.com/RVC-Project/obs-rvc) – Retrieval-based Voice Conversion as an OBS plugin
 - [Riken7/one_tui](https://github.com/Riken7/one_tui) – Your onedrive,inside your terminal!
 - [Scarjit/ts3-sec-cuda-rs](https://github.com/Scarjit/ts3-sec-cuda-rs) – A optionally CUDA accelerated Teamspeak3 Security Level bruteforcer.
@@ -2137,6 +2137,7 @@
 - [tokio-rs/tokio](https://github.com/tokio-rs/tokio) – A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...
 - [tommoa/rs-process-memory](https://github.com/tommoa/rs-process-memory) – A rust library that allows you to read/write into the memory of other processes
 - [tonarino/innernet](https://github.com/tonarino/innernet) – A private network system that uses WireGuard under the hood.
+- [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) – Share files nearby and beyond. 
 - [transact-rs/sqlx](https://github.com/transact-rs/sqlx) – 🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite.
 - [trifectatechfoundation/sudo-rs](https://github.com/trifectatechfoundation/sudo-rs) – A safety oriented and memory safe implementation of sudo and su
 - [trifectatechfoundation/teach-rs](https://github.com/trifectatechfoundation/teach-rs) – A modular, reusable university course for Rust
@@ -2148,6 +2149,7 @@
 - [udoprog/OxidizeBot](https://github.com/udoprog/OxidizeBot) – High performance Twitch bot in Rust
 - [uhwot/lbp_archive_dl](https://github.com/uhwot/lbp_archive_dl)
 - [unknownue/vulkan-tutorial-rust](https://github.com/unknownue/vulkan-tutorial-rust) – Following the vulkan tutorial(https://vulkan-tutorial.com/) using the Rust programming language.
+- [usagi/rust-memory-container-cs](https://github.com/usagi/rust-memory-container-cs) – Rust Memory Container Cheat-sheet
 - [uutils/platform-info](https://github.com/uutils/platform-info) – A cross-platform way to get information about your machine
 - [valence-rs/valence](https://github.com/valence-rs/valence) – A Rust framework for building Minecraft servers.
 - [varjolintu/keepassxc-proxy-rust](https://github.com/varjolintu/keepassxc-proxy-rust) – Application that works as a proxy between Native Messaging browser extension and KeePassXC
@@ -2246,7 +2248,6 @@
 - [thecmdrunner/quick-vm](https://github.com/thecmdrunner/quick-vm) – Setup a Stealth Windows VM on any Linux system using Qemu/KVM. 
 - [tprasadtp/protonvpn-docker](https://github.com/tprasadtp/protonvpn-docker) – ProtonVPN  Wireguard Docker Image. Supports ARMv8 (64-bit ) and x86 (64-Bit). 
 - [trimstray/multitor](https://github.com/trimstray/multitor) – Create multiple TOR instances with a load-balancing.
-- [usagi/rust-memory-container-cs](https://github.com/usagi/rust-memory-container-cs) – Rust Memory Container Cheat-sheet
 - [vic1707/wiws](https://github.com/vic1707/wiws) – A container that encapsulate a Wireguard server to go through a WebSocketTunnel.
 - [vinceliuice/Elegant-grub2-themes](https://github.com/vinceliuice/Elegant-grub2-themes) – Elegant grub2 themes for all linux systems
 - [walterl/proton-privoxy](https://github.com/walterl/proton-privoxy) – Privoxy over ProtonVPN in Docker
@@ -2601,7 +2602,6 @@
 - [timcole/sugma](https://github.com/timcole/sugma) – 🥜 Short URLs Get More Attention - Yet Another URL Shortener...
 - [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) – There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. 
 - [tone-3000/nam-wasm](https://github.com/tone-3000/nam-wasm) – NAM DSP on the Web
-- [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) – Share files nearby and beyond. 
 - [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive) – An advanced calendar card for Home Assistant Lovelace.
 - [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) – Trigger.dev – build and deploy durable AI agents and workflows
 - [trpc/trpc](https://github.com/trpc/trpc) – 🧙‍♀️  Move Fast and Break Nothing. End-to-end typesafe APIs made easy. 
