@@ -639,7 +639,7 @@
 - [Livinglist/Hacki](https://github.com/Livinglist/Hacki) – A highly customizable, open-source Hacker News client.
 - [Merrit/nyrna](https://github.com/Merrit/nyrna) – Suspend games and applications.
 - [MjKey/Mods-Manager-MR](https://github.com/MjKey/Mods-Manager-MR) – Mods Manager for Marvel Rivals
-- [UplinkMessenger/Uplink](https://github.com/UplinkMessenger/Uplink) – (Alpha Software) Secure, end-to-end encrypted text, voice and video in one app, written atop Flutter, Dart, WebRTC, iroh and many more awesome projects and protocols.
+- [UplinkMessenger/Uplink](https://github.com/UplinkMessenger/Uplink) – Secure, end-to-end encrypted text, voice and video in one app, written atop Flutter, Dart, WebRTC, iroh and many more awesome projects and protocols.
 - [anandnet/Harmony-Music](https://github.com/anandnet/Harmony-Music) – A cross platform App for streaming Music
 - [commetchat/commet](https://github.com/commetchat/commet) – Your space to connect
 - [cypherstack/stack_wallet](https://github.com/cypherstack/stack_wallet) – Stack Wallet, a multicoin, cryptocurrency wallet
