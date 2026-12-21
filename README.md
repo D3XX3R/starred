@@ -154,7 +154,6 @@
 - [containers/bubblewrap](https://github.com/containers/bubblewrap) – Low-level unprivileged sandboxing tool used by Flatpak and similar projects
 - [cyanreg/cyanrip](https://github.com/cyanreg/cyanrip) – Bule-ish CD ripper
 - [ejalxndr/wallpiper](https://github.com/ejalxndr/wallpiper) – A translation layer for Wallpaper Engine on x86_64 GNU/Linux
-- [ffmpegwasm/ffmpeg.wasm](https://github.com/ffmpegwasm/ffmpeg.wasm) – FFmpeg for browser, powered by WebAssembly
 - [flightlessmango/MangoHud](https://github.com/flightlessmango/MangoHud) – A Vulkan and OpenGL overlay for monitoring FPS, temperatures, CPU/GPU load and more.
 - [fontforge/fontforge](https://github.com/fontforge/fontforge) – Free (libre) font editor for Windows, Mac OS X and GNU+Linux
 - [free-audio/clap](https://github.com/free-audio/clap) – Audio Plugin API
@@ -659,7 +658,7 @@
 
 ## Dockerfile
 
-- [PeterDaveHello/ipinfo.tw](https://github.com/PeterDaveHello/ipinfo.tw) – 🐳 A self-host  🙅 non-tracking, AD-🆓 ➕ 🍪-🆓 solution to show your IP ℹ️ Super small (🤏10MB)
+- [PeterDaveHello/ipinfo.tw](https://github.com/PeterDaveHello/ipinfo.tw) – 🐳 A lightweight, self-hosted service to check your public IP. ℹ️ No tracking, no ads, no cookies. Tiny Docker image (~10 MB).
 - [clux/muslrust](https://github.com/clux/muslrust) – Docker environment for building musl based static rust binaries
 - [davidusb-geek/emhass-add-on](https://github.com/davidusb-geek/emhass-add-on) – The Home Assistant Add-on for EMHASS: Energy Management Optimization for Home Assistant
 - [jagrit007/homeserver](https://github.com/jagrit007/homeserver) – My home-server application configs
@@ -1070,6 +1069,7 @@
 - [dybdeskarphet/privacy-redirector](https://github.com/dybdeskarphet/privacy-redirector) – 🔀 Redirect social media platforms to their privacy respecting frontends
 - [edo44/edoStereo](https://github.com/edo44/edoStereo) – BetterDiscord Stereo Plugin, better discord stereo plugin
 - [exa-studio/ApiVault](https://github.com/exa-studio/ApiVault) – Your gateway to a world of public APIs.
+- [ffmpegwasm/ffmpeg.wasm](https://github.com/ffmpegwasm/ffmpeg.wasm) – FFmpeg for browser, powered by WebAssembly
 - [fireshare-app/fireshare](https://github.com/fireshare-app/fireshare) – Self host your media and share with unique links
 - [floccusaddon/floccus](https://github.com/floccusaddon/floccus) – :cloud: Sync your bookmarks privately across browsers and devices
 - [forscht/ddrive](https://github.com/forscht/ddrive) – Discord as a filesystem.
@@ -1618,6 +1618,7 @@
 - [diegovelilla/reddit-nemesis](https://github.com/diegovelilla/reddit-nemesis) – Reddit-Nemesis is a Reddit bot that disagrees to any post, sparking debate and keeping conversations lively.
 - [dmunozv04/iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) – SponsorBlock client for all YouTube for TV clients.
 - [domlysz/BlenderGIS](https://github.com/domlysz/BlenderGIS) – Blender addons to make the bridge between Blender and geographic data
+- [donacord/donacord](https://github.com/donacord/donacord) – The most feature rich Discord, Fluxer an Spacebar TUI client.
 - [dp247/StreamsToM3U8](https://github.com/dp247/StreamsToM3U8) – Converts live streams into an M3U8 file and basic EPG. Easily forked and setup for anyone to use!
 - [dr87/Vonovox](https://github.com/dr87/Vonovox) – Realtime AI Voice Converter for NVIDIA GPUs
 - [elduty/velomate](https://github.com/elduty/velomate) – Self-hosted cycling analytics platform — Strava ingestion, Grafana dashboards, intelligent route planning. No Strava Premium required.
@@ -1730,7 +1731,6 @@
 - [snazzybean/roommind](https://github.com/snazzybean/roommind) – Intelligent room climate control for Home Assistant — self-learning MPC, proportional valve control, solar gain modeling
 - [soylent/offstream](https://github.com/soylent/offstream) – Personal twitch stream recorder
 - [spa1teN/Tausendsassa](https://github.com/spa1teN/Tausendsassa) – Multi-purpose Discord bot — RSS/Reddit/Bluesky feeds with CV2 embeds, interactive world map with 3D globe, iCal calendar sync, moderation logging, feedback system, and web admin dashboard.
-- [sparklost/donacord](https://github.com/sparklost/donacord) – The most feature rich Discord/Fluxer/Spacebar TUI client.
 - [sparkyniner/DRISH-X-Satellite-powered-freight-intelligence-](https://github.com/sparkyniner/DRISH-X-Satellite-powered-freight-intelligence-) – Detect, count, and track truck traffic on any highway on Earth using nothing but free Sentinel-2 imagery and a browser.
 - [starman-tech/Mousepods](https://github.com/starman-tech/Mousepods) – Your AirPods are a mouse: AirPods 3 head tracking on Linux, and the first public documentation of Apple RemoteHID (HID over AACP)
 - [stewartmcgown/uds](https://github.com/stewartmcgown/uds) – 📀 Unlimited Google Drive Storage by splitting binary files into base64
@@ -1743,7 +1743,6 @@
 - [trailofbits/algo](https://github.com/trailofbits/algo) – Set up a personal VPN in the cloud
 - [ultrafunkamsterdam/undetected-chromedriver](https://github.com/ultrafunkamsterdam/undetected-chromedriver) – Custom Selenium Chromedriver | Zero-Config | Passes ALL bot mitigation systems (like Distil / Imperva/ Datadadome / CloudFlare IUAM)
 - [volatilityfoundation/volatility](https://github.com/volatilityfoundation/volatility) – An advanced memory forensics framework
-- [w-okada/voice-changer](https://github.com/w-okada/voice-changer) – リアルタイムボイスチェンジャー Realtime Voice Changer
 - [wayneclub/Subtitle-Downloader](https://github.com/wayneclub/Subtitle-Downloader) – Auto download subtitles from streaming services, such as Apple TV+, CatchPlay, Crunchyroll, Disney+, FridayVideo, HBO GO Asia, iQIYI, iTunes, KKTV, LINE TV, meWATCH, MyVideo, NowE, NowPlayer, Viki, Viu, WeTV, YouTube, and etc.
 - [werthdavid/homeassistant-fritzmesh](https://github.com/werthdavid/homeassistant-fritzmesh) – Home Assistant custom component for visualizing FRITZ! Mesh Topology
 - [wizarrrr/wizarr](https://github.com/wizarrrr/wizarr) – Wizarr is an advanced user invitation and management system for Jellyfin, Plex, Emby etc.
@@ -1974,7 +1973,7 @@
 - [griffi-gh/kubi](https://github.com/griffi-gh/kubi) – Multithreaded voxel engine with multiplayer networking based on wgpu (a.k.a another attempt at ripping off Minecraft)
 - [guibeira/wakezilla](https://github.com/guibeira/wakezilla) – A simple Wake-on-LAN & reverse proxy toolkit — wake, route, and control your machines from anywhere. 🦖   
 - [hacknus/serial-monitor-rust](https://github.com/hacknus/serial-monitor-rust) – A cross-platform serial monitor/plotter written entirely in rust.
-- [harlanc/xiu](https://github.com/harlanc/xiu) – A simple,high performance and secure live media server in pure Rust (SRT/RTMP[cluster]/RTSP/WebRTC[whip/whep]/HTTP-FLV/HLS/Media-Over-Quic).🦀
+- [harlanc/xiu](https://github.com/harlanc/xiu) – A simple,high performance and secure live media server in pure Rust(Media-Over-Quic/SRT/RTMP[cluster]/RTSP/WebRTC[whip/whep]/HTTP-FLV/HLS).🦀
 - [hartwork/rust-for-it](https://github.com/hartwork/rust-for-it) – :crab: Wait for one or more services (TCP ports) to be available before executing a command; Rust version of wait-for-it
 - [hedonhermdev/tune-prism](https://github.com/hedonhermdev/tune-prism)
 - [helix-editor/helix](https://github.com/helix-editor/helix) – A post-modern modal text editor.
@@ -2159,6 +2158,7 @@
 - [visioncortex/vtracer](https://github.com/visioncortex/vtracer) – Raster to Vector Graphics Converter
 - [vulkano-rs/vulkano](https://github.com/vulkano-rs/vulkano) – Safe and rich Rust wrapper around the Vulkan API
 - [vv9k/dockeye](https://github.com/vv9k/dockeye) – GUI app for managing Docker/Podman
+- [w-okada/voice-changer](https://github.com/w-okada/voice-changer) – リアルタイムボイスチェンジャー Realtime Voice Changer
 - [w4/rgit](https://github.com/w4/rgit) – 🏯 blazingly fast web frontend for git repositories
 - [warpdotdev/warp](https://github.com/warpdotdev/warp) – Warp is an agentic development environment, born out of the terminal.
 - [wasmerio/wasmer](https://github.com/wasmerio/wasmer) – 🚀 Fast and lightweight sandboxes for your apps and AI agents
