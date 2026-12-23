@@ -770,6 +770,7 @@
 - [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) – Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.
 - [ctrlsam/rigour](https://github.com/ctrlsam/rigour) – A rigorous IoT scanner based on Shodan.io
 - [d6o/Gorganizer](https://github.com/d6o/Gorganizer) – Organize your folders into a beautiful classified folder structure with this perfect tool
+- [deepch/RTSPtoWeb](https://github.com/deepch/RTSPtoWeb) – RTSP cameras in a browser as MSE, WebRTC, or HLS. One Go binary, no ffmpeg or GStreamer.
 - [diamondburned/dissent](https://github.com/diamondburned/dissent) – Tiny native Discord app
 - [dolthub/dolt](https://github.com/dolthub/dolt) – Dolt – Git for Data
 - [dwot/isley](https://github.com/dwot/isley) – Self-Hosted Cannabis Grow Journal with sensor tracking for AC Infinity Controllers and Ecowitt Soil Sensors
@@ -1059,7 +1060,6 @@
 - [cracker0dks/CaptchaSolver](https://github.com/cracker0dks/CaptchaSolver) – JDownload 2 Offline Captcha Solver
 - [dane-9/Streamline-Workshop-Downloader](https://github.com/dane-9/Streamline-Workshop-Downloader) – Streamline - A Modern Steam Workshop Downloader
 - [debloper/xplex](https://github.com/debloper/xplex) – The renaissance will be multi-streamed LIVE—with xplex!
-- [deepch/RTSPtoWeb](https://github.com/deepch/RTSPtoWeb) – RTSP cameras in a browser as MSE, WebRTC, or HLS. One Go binary, no ffmpeg or GStreamer.
 - [dessant/buster](https://github.com/dessant/buster) – Captcha solver extension for humans, available for Chrome, Edge and Firefox
 - [dhowe/AdNauseam](https://github.com/dhowe/AdNauseam) – AdNauseam: Fight back against advertising surveillance
 - [discord-modifications/better-discord-plugins](https://github.com/discord-modifications/better-discord-plugins) – A collection of my BetterDiscord plugins.
@@ -1563,7 +1563,7 @@
 - [Woahai321/list-sync](https://github.com/Woahai321/list-sync) – ListSync automates the import of your IMDB & Trakt lists into Overseerr & Jellyseerr, simplifying your movie management. https://discord.gg/Dy5xNzEHKw
 - [Woolverine94/biniou](https://github.com/Woolverine94/biniou) – a self-hosted webui for 30+ generative ai
 - [WorldObservationLog/AppleMusicDecrypt](https://github.com/WorldObservationLog/AppleMusicDecrypt) – Apple Music decryption tool, inspired by zhaarey/apple-music-alac-atmos-downloader
-- [Wyze3306/BedrockOnLinux](https://github.com/Wyze3306/BedrockOnLinux) – Run Minecraft Bedrock for Windows seamlessly on Linux.
+- [Wyze3306/BedrockOnLinux](https://github.com/Wyze3306/BedrockOnLinux) – Play Minecraft Bedrock on Linux and Steam Deck: the real Windows version, with Xbox sign-in, friends, servers and Realms. Free launcher for Ubuntu, Fedora, Arch, Bazzite and more.
 - [Xientraa/The-Sims-Resource-Downloader](https://github.com/Xientraa/The-Sims-Resource-Downloader) – A Python tool to download items with ease from The Sims Resource.
 - [ZFTurbo/Music-Source-Separation-Training](https://github.com/ZFTurbo/Music-Source-Separation-Training) – Repository for training models for music source separation.
 - [ZackGphom/GLORP](https://github.com/ZackGphom/GLORP) – Optimized Pixel-Art to SVG converter with Greedy Meshing.
@@ -1973,7 +1973,7 @@
 - [griffi-gh/kubi](https://github.com/griffi-gh/kubi) – Multithreaded voxel engine with multiplayer networking based on wgpu (a.k.a another attempt at ripping off Minecraft)
 - [guibeira/wakezilla](https://github.com/guibeira/wakezilla) – A simple Wake-on-LAN & reverse proxy toolkit — wake, route, and control your machines from anywhere. 🦖   
 - [hacknus/serial-monitor-rust](https://github.com/hacknus/serial-monitor-rust) – A cross-platform serial monitor/plotter written entirely in rust.
-- [harlanc/xiu](https://github.com/harlanc/xiu) – A simple,high performance and secure live media server in pure Rust(Media-Over-Quic/SRT/RTMP[cluster]/RTSP/WebRTC[whip/whep]/HTTP-FLV/HLS).🦀
+- [harlanc/xiu](https://github.com/harlanc/xiu) – A simple,high performance and secure live media server in pure Rust(Media-Over-Quic/SRT/RTMP[cluster]/RTSP/WebRTC[whip/whep]/HTTP-FLV/[LL-]HLS).🦀
 - [hartwork/rust-for-it](https://github.com/hartwork/rust-for-it) – :crab: Wait for one or more services (TCP ports) to be available before executing a command; Rust version of wait-for-it
 - [hedonhermdev/tune-prism](https://github.com/hedonhermdev/tune-prism)
 - [helix-editor/helix](https://github.com/helix-editor/helix) – A post-modern modal text editor.
@@ -2533,7 +2533,7 @@
 - [mohyware/packet-meter](https://github.com/mohyware/packet-meter) – Cross-platform network traffic monitoring system that can be self-hosted easily.
 - [molvqingtai/WebChat](https://github.com/molvqingtai/WebChat) – 💬 Chat with anyone on any website.
 - [mozzius/graysky](https://github.com/mozzius/graysky) – a bluesky client for ios and android
-- [mrgodhani/raven-reader](https://github.com/mrgodhani/raven-reader) – 📖 All your articles in one place. Beautiful.
+- [mrgodhani/raven-reader](https://github.com/mrgodhani/raven-reader) – A calm, local-first desktop reader for RSS, podcasts and YouTube.
 - [muxinc/stream.new](https://github.com/muxinc/stream.new) – The repo for https://stream.new
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) – Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 - [nab138/iloader](https://github.com/nab138/iloader) – User friendly sideloader
