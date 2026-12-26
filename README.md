@@ -942,7 +942,7 @@
 - [MCRcortex/vulkanite](https://github.com/MCRcortex/vulkanite) – A minecraft mod designed to bring vulkan hardware raytracing to minecraft java edition
 - [MeteorDevelopment/baritone](https://github.com/MeteorDevelopment/baritone) – google maps for block game
 - [MeteorDevelopment/meteor-client](https://github.com/MeteorDevelopment/meteor-client) – Based Minecraft utility mod.
-- [Minestom/Minestom](https://github.com/Minestom/Minestom) – 26.4 Lightweight Minecraft server
+- [Minestom/Minestom](https://github.com/Minestom/Minestom) – 26.4.1 Lightweight Minecraft server
 - [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) – Ghidra is a software reverse engineering (SRE) framework
 - [NythicalNorm/VoxelSpaceProgram](https://github.com/NythicalNorm/VoxelSpaceProgram) – A Minecraft space mod with realistic orbital mechanics in a truly big solar system.
 - [PeterCxy/Shelter](https://github.com/PeterCxy/Shelter) – This repository is a mirror of https://gitea.angry.im/PeterCxy/Shelter. For bug reports, use https://lists.sr.ht/~petercxy/shelter
@@ -969,7 +969,7 @@
 - [meza/SoundsBeGone](https://github.com/meza/SoundsBeGone) – A Minecraft Mod for muting specific sounds you don't want to hear. (Great for Misophonia)
 - [mircokroon/minecraft-world-downloader](https://github.com/mircokroon/minecraft-world-downloader) – Download Minecraft worlds, extend server's render distance. 1.12.2 - 1.21
 - [mt1006/mc-ar-mod](https://github.com/mt1006/mc-ar-mod) – Asynchronous reprojection in Minecraft
-- [prometheusreengineering/minecraft-essential](https://github.com/prometheusreengineering/minecraft-essential) – A Prometheus patch for Essential Mod that unlocks every cosmetic and emote in your game, including legacy ones Essential no longer sells.
+- [prometheusreengineering/minecraft-essential](https://github.com/prometheusreengineering/minecraft-essential) – A Prometheus patch for Essential that unlocks every cosmetic and emote in your game, including legacy ones Essential no longer sells.
 - [questdb/questdb](https://github.com/questdb/questdb) – QuestDB is a high performance, open-source, time-series database
 - [rfresh2/ZenithProxy](https://github.com/rfresh2/ZenithProxy) – 2b2t minecraft proxy / bot
 - [sakura-ryoko/malilib](https://github.com/sakura-ryoko/malilib) – Library mod for masa's client-side Minecraft mods
@@ -1112,7 +1112,6 @@
 - [orbitdb/orbitdb](https://github.com/orbitdb/orbitdb) – Peer-to-Peer Databases for the Decentralized Web
 - [ost056/SteamAuthTool](https://github.com/ost056/SteamAuthTool) – A desktop application that replicates the functionality of the Steam mobile application. You can add multiple accounts, use proxies, log into accounts using a QR code and confirm actions on your account!
 - [overleaf/overleaf](https://github.com/overleaf/overleaf) – A web-based collaborative LaTeX editor
-- [padloc/padloc](https://github.com/padloc/padloc) – A modern, open source password manager for individuals and teams.
 - [phiilu/mailman](https://github.com/phiilu/mailman) – Mailman is a GUI to help you manage your email accounts stored in a MySQL/MariaDB database.
 - [piskevalee-cpu/OpenSync](https://github.com/piskevalee-cpu/OpenSync) – Bring ownership back, sync your saves
 - [pixeltris/TwitchAdSolutions](https://github.com/pixeltris/TwitchAdSolutions)
@@ -1654,7 +1653,6 @@
 - [iamkroot/trakt-scrobbler](https://github.com/iamkroot/trakt-scrobbler) – Scrobbler for trakt.tv that supports VLC, Plex, MPC-HC, and MPV.
 - [ihabunek/twitch-dl](https://github.com/ihabunek/twitch-dl) – CLI tool for downloading videos from Twitch.
 - [imLinguin/nile](https://github.com/imLinguin/nile) – Unofficial Amazon Games client
-- [infiniV/VoiceFlow](https://github.com/infiniV/VoiceFlow) – Local voice dictation and meeting recorder for Windows + Linux. Hold a hotkey to dictate, or record long-form meetings with system audio. Whisper transcription, bring-your-own-LLM summaries. Open source.
 - [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) – Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.
 - [iperov/DeepFaceLive](https://github.com/iperov/DeepFaceLive) – Real-time face swap for PC streaming or video calls
 - [ivan-pinatti-labs/docker-torrent-box-with-vpn](https://github.com/ivan-pinatti-labs/docker-torrent-box-with-vpn) – Torrent / Usenet / NZB container stack with VPN (ProtonVPN) to be run by Docker Compose
@@ -1703,7 +1701,7 @@
 - [openai/whisper](https://github.com/openai/whisper) – Robust Speech Recognition via Large-Scale Weak Supervision
 - [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) – Open Data Platform for analysts, quants and AI agents.
 - [paolo-projects/unlocker](https://github.com/paolo-projects/unlocker) – VMware Workstation macOS 
-- [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) – A community-supported supercharged document management system: scan, index and archive all your documents
+- [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) – A community-supported open-source document management system: scan, index and archive all your documents
 - [pdm-project/pdm](https://github.com/pdm-project/pdm) – A modern Python package and dependency manager supporting the latest PEP standards
 - [pdreker/fritz_exporter](https://github.com/pdreker/fritz_exporter) – Prometheus exporter for Fritz!Box home routers
 - [pnbruckner/ha-composite-tracker](https://github.com/pnbruckner/ha-composite-tracker) – Home Assistant Composite Device Tracker
@@ -1993,6 +1991,7 @@
 - [imager-io/imager](https://github.com/imager-io/imager) – Automated image compression for efficiently distributing images on the web.
 - [iman-salmani/iplan](https://github.com/iman-salmani/iplan) – Your plan for improving personal life and workflow
 - [imsnif/bandwhich](https://github.com/imsnif/bandwhich) – Terminal bandwidth utilization tool
+- [infiniV/VoiceFlow](https://github.com/infiniV/VoiceFlow) – Local voice dictation and meeting recorder for Windows + Linux. Hold a hotkey to dictate, or record long-form meetings with system audio. Whisper transcription, bring-your-own-LLM summaries. Open source.
 - [jacob-pro/solar-screen-brightness](https://github.com/jacob-pro/solar-screen-brightness) – Automatically adjust monitor / screen brightness at night using sunrise/sunset times
 - [janhq/jan](https://github.com/janhq/jan) – Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
 - [japandotorg/LemonCord](https://github.com/japandotorg/LemonCord) – A fast & light weight Discord Client made with love using the Rust programming language.
@@ -2556,6 +2555,7 @@
 - [osbytes/crypt.fyi](https://github.com/osbytes/crypt.fyi) – Ephemeral, zero-knowledge, end-to-end post-quantum encrypted sensitive data sharing
 - [osuplace/templateManager](https://github.com/osuplace/templateManager) – Template manager for various canvas games
 - [overlayeddev/overlayed](https://github.com/overlayeddev/overlayed) – A modern, open-source, and free voice chat overlay for Discord that supports Mac, Linux, and Windows
+- [padloc/padloc](https://github.com/padloc/padloc) – A modern, open source password manager for individuals and teams.
 - [paprikka/butter](https://github.com/paprikka/butter) – A browser extension removing sponsored content from Youtube
 - [patrickkfkan/reddit-dl](https://github.com/patrickkfkan/reddit-dl) – Reddit downloader
 - [pavlobu/deskreen](https://github.com/pavlobu/deskreen) – Deskreen turns any device with a web browser into a secondary screen for your computer. ⭐️ Star to support our work!
