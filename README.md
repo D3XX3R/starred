@@ -344,7 +344,7 @@
 - [openbullet/OpenBullet2](https://github.com/openbullet/OpenBullet2) – OpenBullet reinvented
 - [pearlxcore/PS5PKGTool](https://github.com/pearlxcore/PS5PKGTool) – A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.
 - [porrasm/csgo-chat-gpt](https://github.com/porrasm/csgo-chat-gpt) – ChatGPT integrated into CS:GO chat.
-- [raynedotstudio/rise-player-windows](https://github.com/raynedotstudio/rise-player-windows) – Core Media Player of the Rise Media suite of applications. Built in WinUI 3 and for the Windows App SDK.
+- [raynedotstudio/rise-player-windows](https://github.com/raynedotstudio/rise-player-windows) – Modern media player for Windows, based on mpv. Built with WinUI and for the Windows App SDK.
 - [recyclarr/recyclarr](https://github.com/recyclarr/recyclarr) – Automatically sync TRaSH Guides to your Sonarr and Radarr instances
 - [redcode-labs/easyWSL](https://github.com/redcode-labs/easyWSL) – Create WSL distros based on Docker Images.
 - [robvdpol/RaceControl](https://github.com/robvdpol/RaceControl) – Race Control is a standalone, open source F1TV client for Windows, written in C# on the .NET platform.
@@ -989,6 +989,7 @@
 
 - [0x41c/invisible-chat](https://github.com/0x41c/invisible-chat) – A cool Powercord plugin
 - [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) – Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
+- [ActivityWatch/aw-watcher-web](https://github.com/ActivityWatch/aw-watcher-web) – Browser watcher for ActivityWatch
 - [Alex313031/apple-music-desktop](https://github.com/Alex313031/apple-music-desktop) – An Electron app that provides a native Apple Music experience for Linux & Windows.
 - [Alex313031/quark-player](https://github.com/Alex313031/quark-player) – An Electron based Web Video Services Player, supporting Netflix, Youtube, Twitch, Floatplane, Hulu and More!
 - [AlexandrErohin/home-assistant-flightradar24](https://github.com/AlexandrErohin/home-assistant-flightradar24) – Flightradar24 integration for Home Assistant
@@ -1585,10 +1586,10 @@
 - [berezhinskiy/ecoflow_exporter](https://github.com/berezhinskiy/ecoflow_exporter) – Prometheus exporter for EcoFlow portable power stations
 - [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) – 1 min voice data can also be used to train a good TTS model! (few shot voice cloning)
 - [bitcart/bitcart](https://github.com/bitcart/bitcart) – Bitcart is a free and open-source self-hosted payment processor for BTC, LTC, BCH, XMR, ETH, TRX, USDT and more
-- [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) – NVR with realtime local object detection for IP cameras
+- [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) – Network video recorder (NVR) with realtime local object detection for IP cameras
 - [borgbackup/borg](https://github.com/borgbackup/borg) – Deduplicating archiver with compression and authenticated encryption.
 - [boudywho/easy-spicetify-linux](https://github.com/boudywho/easy-spicetify-linux) – A shell script that automatically installs and setups Spicetify for you
-- [bramstroker/homeassistant-powercalc](https://github.com/bramstroker/homeassistant-powercalc) – Home Assistant Custom component to calculate estimated power consumption of lights and other appliances
+- [bramstroker/homeassistant-powercalc](https://github.com/bramstroker/homeassistant-powercalc) – Track energy consumption and electricity costs without smart plugs. Create virtual power and energy sensors for lights, fans and appliances. Works with the Home Assistant Energy Dashboard.
 - [bumble-tech/private-detector](https://github.com/bumble-tech/private-detector) – Bumble's Private Detector - a pretrained model for detecting lewd images
 - [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb) – 🛡️ Open-source and cloud-native Web Application Firewall (WAF)
 - [carelesshangman/psarc2feedpak](https://github.com/carelesshangman/psarc2feedpak)
@@ -1840,7 +1841,7 @@
 - [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) – Truly independent web browser
 - [LemmyNet/lemmy](https://github.com/LemmyNet/lemmy) – 🐀 A decentralised discussion platform for communities.
 - [Lodestone-Team/lodestone](https://github.com/Lodestone-Team/lodestone) – A free, open source server hosting tool for Minecraft and other multiplayer games
-- [LuckyHead11/ViceLauncher](https://github.com/LuckyHead11/ViceLauncher) – Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy, with a built-in Mods tab (PortWatch catalogue, per-port installs, launch with or without mods), presets, saves and run reports. Windows (WPF) and Linux (GTK 4 + Proton); contains no game files.
+- [LuckyHead11/ViceLauncher](https://github.com/LuckyHead11/ViceLauncher) – A fast, stable launcher for GTA PC ports, made in Rust. Install, update and play them on Windows, Linux and Steam Deck, with mods, saves, controllers and session reports. Contains no game files.
 - [Majora320/steamid-ng](https://github.com/Majora320/steamid-ng) – An easy-to-use steamid type with functions to parse and render steam2 and steam3 IDs.
 - [MolotovCherry/virtual-display-rs](https://github.com/MolotovCherry/virtual-display-rs) – A Windows virtual display driver to add multiple virtual monitors to your PC! For Win10+. Works with VR, obs, streaming software, etc
 - [Morganamilo/paru](https://github.com/Morganamilo/paru) – Feature packed AUR helper
@@ -1991,7 +1992,7 @@
 - [imager-io/imager](https://github.com/imager-io/imager) – Automated image compression for efficiently distributing images on the web.
 - [iman-salmani/iplan](https://github.com/iman-salmani/iplan) – Your plan for improving personal life and workflow
 - [imsnif/bandwhich](https://github.com/imsnif/bandwhich) – Terminal bandwidth utilization tool
-- [infiniV/VoiceFlow](https://github.com/infiniV/VoiceFlow) – Local voice dictation and meeting recorder for Windows + Linux. Hold a hotkey to dictate, or record long-form meetings with system audio. Whisper transcription, bring-your-own-LLM summaries. Open source.
+- [infiniV/VoiceFlow](https://github.com/infiniV/VoiceFlow) – Hold a key and talk, and your words are typed where your cursor is. Free, local voice dictation and meeting notes for Linux and Windows (macOS experimental). Your voice stays on your computer.
 - [jacob-pro/solar-screen-brightness](https://github.com/jacob-pro/solar-screen-brightness) – Automatically adjust monitor / screen brightness at night using sunrise/sunset times
 - [janhq/jan](https://github.com/janhq/jan) – Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
 - [japandotorg/LemonCord](https://github.com/japandotorg/LemonCord) – A fast & light weight Discord Client made with love using the Rust programming language.
@@ -2036,6 +2037,7 @@
 - [microsoft/openvmm](https://github.com/microsoft/openvmm) – Home of OpenVMM and OpenHCL
 - [microsoft/windows-rs](https://github.com/microsoft/windows-rs) – Rust for Windows
 - [mingue/journal-viewer](https://github.com/mingue/journal-viewer) – Visualize your systemd logs with filters, themes... built on Rust & Vue
+- [mitsuki-launcher/mitsuki](https://github.com/mitsuki-launcher/mitsuki) – QtQuick based game launcher for Linux
 - [monroeclinton/mwm](https://github.com/monroeclinton/mwm) – My Window Manager
 - [moonrepo/moon](https://github.com/moonrepo/moon) – A build system and monorepo management tool for the web ecosystem, written in Rust.
 - [mountain-loop/yaak](https://github.com/mountain-loop/yaak) – The most intuitive desktop API client. Organize and execute REST, GraphQL, WebSockets, Server Sent Events, and gRPC 🦬
@@ -2056,7 +2058,6 @@
 - [oferchen/rsync](https://github.com/oferchen/rsync) – Classic rsync re-implementation in pure Rust
 - [ogham/exa](https://github.com/ogham/exa) – A modern replacement for ‘ls’.
 - [ogxd/gxhash](https://github.com/ogxd/gxhash) – Unsafely fast hashing algorithm 📈
-- [omikuji-launcher/omikuji](https://github.com/omikuji-launcher/omikuji) – QtQuick based game launcher for Linux
 - [opensourcecheemsburgers/RustyTube](https://github.com/opensourcecheemsburgers/RustyTube) – A rusty Youtube client.
 - [orf/gping](https://github.com/orf/gping) – Ping, but with a graph
 - [orhun/git-cliff](https://github.com/orhun/git-cliff) – A highly customizable Changelog Generator that follows Conventional Commit specifications ⛰️ 
@@ -2141,7 +2142,7 @@
 - [trifectatechfoundation/sudo-rs](https://github.com/trifectatechfoundation/sudo-rs) – A safety oriented and memory safe implementation of sudo and su
 - [trifectatechfoundation/teach-rs](https://github.com/trifectatechfoundation/teach-rs) – A modular, reusable university course for Rust
 - [trumank/uesave](https://github.com/trumank/uesave) – Rust library and CLI to read and write Unreal Engine save files
-- [tsukinaha/tsukimi](https://github.com/tsukinaha/tsukimi) – A simple third-party Jellyfin client for Linux
+- [tsukinaha/tsukimi](https://github.com/tsukinaha/tsukimi) – A simple third-party Jellyfin client
 - [tw93/Pake](https://github.com/tw93/Pake) – Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
 - [twitch-rs/twitch_api](https://github.com/twitch-rs/twitch_api) – Rust library for talking with the Twitch API aka. "Helix", TMI and more! Use Twitch endpoints fearlessly!
 - [typst/typst](https://github.com/typst/typst) – A markup-based typesetting system that is powerful and easy to learn.
@@ -2319,7 +2320,6 @@
 
 - [0010aor/FlashNotes](https://github.com/0010aor/FlashNotes)
 - [4gray/iptvnator](https://github.com/4gray/iptvnator) – :tv: Cross-platform IPTV player application with multiple features, such as support of m3u and m3u8 playlists, favorites, TV guide, TV archive/catchup and more.
-- [ActivityWatch/aw-watcher-web](https://github.com/ActivityWatch/aw-watcher-web) – Browser watcher for ActivityWatch
 - [AdventDevInc/kudu](https://github.com/AdventDevInc/kudu) – Free Windows, Mac and Linux cleaner, scanner, and more.
 - [AlexGustafsson/homebridge-wol](https://github.com/AlexGustafsson/homebridge-wol) – A Wake on Lan plugin for Homebridge
 - [AlphaNecron/Void](https://github.com/AlphaNecron/Void) – Fast and elegant file hosting service.
@@ -2516,7 +2516,7 @@
 - [leon-ai/leon](https://github.com/leon-ai/leon) – 🧠 Leon is your open-source personal assistant.
 - [linkwarden/linkwarden](https://github.com/linkwarden/linkwarden) – ⚡️⚡️⚡️ Self-hosted collaborative bookmark manager to collect, read, annotate, and fully preserve what matters, all in one place.
 - [lissy93/personal-security-checklist](https://github.com/lissy93/personal-security-checklist) – 🔒 A compiled checklist of 300+ tips for protecting digital security and privacy in 2026
-- [lklynet/aurral](https://github.com/lklynet/aurral) – Find new music, get it, and play it, all on your own server.
+- [lklynet/aurral](https://github.com/lklynet/aurral) – The free, open-source Spotify replacement that runs on your own computer.
 - [lmarschall/wembat](https://github.com/lmarschall/wembat) – Wembat enables developers to authenticate users and encrypt data via the PRF extension of WebAuthn.
 - [louislam/dockge](https://github.com/louislam/dockge) – A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager
 - [makeplane/plane](https://github.com/makeplane/plane) – 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.
