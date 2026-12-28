@@ -470,6 +470,7 @@
 - [davidedmundson/kiot](https://github.com/davidedmundson/kiot) – Linux (KDE?) integration for Home Assistant via MQTT
 - [dekomote/vermouth](https://github.com/dekomote/vermouth) – A native C++/Qt Linux launcher for Windows, Steam, GOG and retro games. 2.3 MB installed. Zero bloat. KDE-first.
 - [deminimis/minimalimageviewer](https://github.com/deminimis/minimalimageviewer) – The most lightweight image viewer for Windows, supporting a wide range of image formats. 
+- [derrod/obs-roi-ui](https://github.com/derrod/obs-roi-ui) – A plugin for encoding nerds.
 - [deskflow/deskflow](https://github.com/deskflow/deskflow) – Share a single keyboard and mouse between multiple computers.
 - [dewcked/StreamLinkerino](https://github.com/dewcked/StreamLinkerino) – Twitch.tv client using only StreamLink, MPV, and Chatterino - Windows port (Notice: Message from 4/9/2023, I will fix some bugs and maybe update Qt version? within year 2023. maybe with more functionality)
 - [dheerajshenoy/lektra](https://github.com/dheerajshenoy/lektra) – High-performance document and image viewer that prioritizes screen space and control.
@@ -576,7 +577,6 @@
 - [Andersama/obs-asio](https://github.com/Andersama/obs-asio) – ASIO plugin for OBS-Studio
 - [EZ64cool/obs-hadowplay](https://github.com/EZ64cool/obs-hadowplay)
 - [ShiralynDev/SimrailRPCExtender](https://github.com/ShiralynDev/SimrailRPCExtender)
-- [derrod/obs-roi-ui](https://github.com/derrod/obs-roi-ui) – A plugin for encoding nerds.
 - [univrsal/dvds3](https://github.com/univrsal/dvds3) – Will it hit the corner?
 
 <div id="css"></div>
@@ -969,7 +969,7 @@
 - [meza/SoundsBeGone](https://github.com/meza/SoundsBeGone) – A Minecraft Mod for muting specific sounds you don't want to hear. (Great for Misophonia)
 - [mircokroon/minecraft-world-downloader](https://github.com/mircokroon/minecraft-world-downloader) – Download Minecraft worlds, extend server's render distance. 1.12.2 - 1.21
 - [mt1006/mc-ar-mod](https://github.com/mt1006/mc-ar-mod) – Asynchronous reprojection in Minecraft
-- [prometheusreengineering/minecraft-essential](https://github.com/prometheusreengineering/minecraft-essential) – A Prometheus patch for Essential that unlocks every cosmetic and emote in your game, including legacy ones Essential no longer sells.
+- [prometheusreengineering/essential](https://github.com/prometheusreengineering/essential) – A Prometheus patch for Essential that unlocks every cosmetic and emote in your game, including legacy ones Essential no longer sells.
 - [questdb/questdb](https://github.com/questdb/questdb) – QuestDB is a high performance, open-source, time-series database
 - [rfresh2/ZenithProxy](https://github.com/rfresh2/ZenithProxy) – 2b2t minecraft proxy / bot
 - [sakura-ryoko/malilib](https://github.com/sakura-ryoko/malilib) – Library mod for masa's client-side Minecraft mods
@@ -989,6 +989,7 @@
 
 - [0x41c/invisible-chat](https://github.com/0x41c/invisible-chat) – A cool Powercord plugin
 - [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) – Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
+- [6xvl/paralives-plugins-index](https://github.com/6xvl/paralives-plugins-index) – Curated BepInEx plugin index for Paralives, consumed by the 6ix Plugin Hub.
 - [ActivityWatch/aw-watcher-web](https://github.com/ActivityWatch/aw-watcher-web) – Browser watcher for ActivityWatch
 - [Alex313031/apple-music-desktop](https://github.com/Alex313031/apple-music-desktop) – An Electron app that provides a native Apple Music experience for Linux & Windows.
 - [Alex313031/quark-player](https://github.com/Alex313031/quark-player) – An Electron based Web Video Services Player, supporting Netflix, Youtube, Twitch, Floatplane, Hulu and More!
@@ -1024,7 +1025,6 @@
 - [PlaceDE-Official/place-overlay](https://github.com/PlaceDE-Official/place-overlay)
 - [PrismarineJS/mineflayer](https://github.com/PrismarineJS/mineflayer) – Create Minecraft bots with a powerful, stable, and high level JavaScript API.
 - [REVENGE977/Xenon-Bot-JavaScript-Edition](https://github.com/REVENGE977/Xenon-Bot-JavaScript-Edition) – non-official xenon bot javascript edition , a bot for backup discord servers and more features .
-- [Revadike/epicgames-freebies-claimer](https://github.com/Revadike/epicgames-freebies-claimer) – Claim available free game promotions from the Epic Games Store.
 - [Sanket9225/UsenetStreamer](https://github.com/Sanket9225/UsenetStreamer) – UsenetStreamer lets you stream any NZB files directly into Stremio. Bring your own sources, connect Prowlarr or NZBHydra, add indexers via built-in Newznab support, or link your Easynews account using the native Easynews indexer. It performs instant health checks on Usenet results and delivers fast, reliable streaming into Stremio.
 - [SebOuellette/LiveBot](https://github.com/SebOuellette/LiveBot) – An app that allows you to be inside a bot!
 - [Seedess/webseed](https://github.com/Seedess/webseed) – Seedess P2P Video Streaming BitTorrent Server
@@ -1201,7 +1201,7 @@
 - [seemoo-lab/watchwitch](https://github.com/seemoo-lab/watchwitch) – Android Interoperability for the Apple Watch
 - [siketyan/intellij-rustowl](https://github.com/siketyan/intellij-rustowl) – Visualize ownerships and lifetimes in Rust on IntelliJ IDEs.
 - [twireapp/Twire](https://github.com/twireapp/Twire) – Twire is an alternative and open source Twitch client for Android
-- [yuroyami/syncplay-mobile](https://github.com/yuroyami/syncplay-mobile) – 📱 Syncplay Mobile (now Synkplay) is a Syncplay client app for Android and iOS. Watch stuff in sync with your friends. Compatible with the official Syncplay for PC. Fully written in Kotlin and Compose multiplatform.
+- [yuroyami/syncplay-mobile](https://github.com/yuroyami/syncplay-mobile) – 📱 Syncplay Mobile (now Synkplay) is a Syncplay client app for Android, iOS, Desktop, and web browsers. Watch stuff in sync with your friends. Compatible with the official Syncplay for PC. Fully written in Kotlin and Compose multiplatform.
 
 <div id="liquid"></div>
 
@@ -1449,7 +1449,6 @@
 - [152334H/DL-Art-School](https://github.com/152334H/DL-Art-School) – TorToiSe fine-tuning with DLAS
 - [2bc4/streamlink-ttvlol](https://github.com/2bc4/streamlink-ttvlol) – Streamlink Twitch plugin modified to work with the TTV.LOL API
 - [3dg1luk43/ha_washdata](https://github.com/3dg1luk43/ha_washdata) – Home Assistant integration for smart-plug appliance monitoring: detects cycles, matches programs, estimates time remaining. Supports washing machines, dryers, dishwashers and more.
-- [6xvl/paralives-plugins-index](https://github.com/6xvl/paralives-plugins-index) – Curated BepInEx plugin index for Paralives, consumed by the 6ix Plugin Hub.
 - [9001/copyparty](https://github.com/9001/copyparty) – Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file
 - [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) – Stable Diffusion web UI
 - [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) – The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.
@@ -2387,6 +2386,7 @@
 - [QwikDev/partytown](https://github.com/QwikDev/partytown) – Relocate resource intensive third-party scripts off of the main thread and into a web worker. 🎉
 - [ReikanYsora/Helios](https://github.com/ReikanYsora/Helios) – Helios - Make your energy visible, in 2.5D in a Lovelace card for Home Assistant
 - [Rested/RSurvA](https://github.com/Rested/RSurvA) – Really Super Anonymous Surveys - Surveys which claim to be anonymous often are not.  RSurvA tries to do anonymous surveys better.
+- [Revadike/epicgames-freebies-claimer](https://github.com/Revadike/epicgames-freebies-claimer) – Claim available free game promotions from the Epic Games Store.
 - [Sakhnovkrg/Keysee-App](https://github.com/Sakhnovkrg/Keysee-App) – Keystrokes and mouse clicks visualizer for tutorial creators
 - [SaladTechnologies/salad-applications](https://github.com/SaladTechnologies/salad-applications) – Home of the Salad web app
 - [Sandakan/Nora](https://github.com/Sandakan/Nora) – An elegant music player built using Electron and React. Inspired from Oto Music for Android by Piyush Mamidwar.
