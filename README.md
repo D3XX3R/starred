@@ -202,6 +202,7 @@
 ## C#
 
 - [13xforever/psn-pkg-validator](https://github.com/13xforever/psn-pkg-validator) – Tool to check PS3 PSN PKG integrity
+- [6xvl/paralives-plugins-index](https://github.com/6xvl/paralives-plugins-index) – Curated BepInEx plugin index for Paralives, consumed by the 6ix Plugin Hub.
 - [Abdelrhman-AK/WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter) – Advanced Windows Appearance Editor
 - [Adsito/RustMapEditor](https://github.com/Adsito/RustMapEditor) – Open source map editor in Unity, for Rust.
 - [Ashfaaq18/OpenNetMeter](https://github.com/Ashfaaq18/OpenNetMeter) – A simple program to monitor your network/data usage. Made for the average windows user.
@@ -379,7 +380,7 @@
 - [AmusementClub/vs-mlrt](https://github.com/AmusementClub/vs-mlrt) – Efficient CPU/GPU ML Runtimes for VapourSynth (with built-in support for waifu2x, DPIR, RealESRGANv2/v3, Real-CUGAN, RIFE, SCUNet, ArtCNN and more!)
 - [BernardoGiordano/Checkpoint](https://github.com/BernardoGiordano/Checkpoint) – Fast and simple homebrew save management framework for 3DS and Switch.
 - [Berny23/virtual-surround-manager](https://github.com/Berny23/virtual-surround-manager) – Virtual 3D sound for headphones on Linux
-- [Capt-Hunter/HSF](https://github.com/Capt-Hunter/HSF) – ReShade add-on that brings NVIDIA DLSS Frame Generation (up to 6x) to DX9, DX11, DX12 and Vulkan games
+- [Capt-Hunter/HSF](https://github.com/Capt-Hunter/HSF) – ReShade add-on that brings NVIDIA DLSS Frame Generation (up to 6x) to DX9, DX11, DX12, Vulkan and OpenGL games
 - [Chatterino/chatterino2](https://github.com/Chatterino/chatterino2) – Chat client for https://twitch.tv
 - [DaltonLens/DaltonLens](https://github.com/DaltonLens/DaltonLens) – Desktop utility to assist color blind people with different kind of real-time filters.
 - [DarthTon/Xenos](https://github.com/DarthTon/Xenos) – Windows dll injector
@@ -989,7 +990,6 @@
 
 - [0x41c/invisible-chat](https://github.com/0x41c/invisible-chat) – A cool Powercord plugin
 - [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) – Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
-- [6xvl/paralives-plugins-index](https://github.com/6xvl/paralives-plugins-index) – Curated BepInEx plugin index for Paralives, consumed by the 6ix Plugin Hub.
 - [ActivityWatch/aw-watcher-web](https://github.com/ActivityWatch/aw-watcher-web) – Browser watcher for ActivityWatch
 - [Alex313031/apple-music-desktop](https://github.com/Alex313031/apple-music-desktop) – An Electron app that provides a native Apple Music experience for Linux & Windows.
 - [Alex313031/quark-player](https://github.com/Alex313031/quark-player) – An Electron based Web Video Services Player, supporting Netflix, Youtube, Twitch, Floatplane, Hulu and More!
@@ -1184,7 +1184,6 @@
 
 - [Avanatiker/WorldTools](https://github.com/Avanatiker/WorldTools) – A powerful Minecraft Mod that captures high-detail snapshots of server worlds locally.
 - [Chrisbattarbee/librepods](https://github.com/Chrisbattarbee/librepods) – AirPods liberated from Apple's ecosystem.
-- [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck) – DroidDeck brings the SteamOS experience to Android
 - [ReVanced/revanced-manager](https://github.com/ReVanced/revanced-manager) – 💊 Application to use ReVanced on Android 
 - [Schaka/janitorr](https://github.com/Schaka/janitorr) – Cleans your Radarr, Sonarr, Jellyseerr and Jellyfin before you run out of space
 - [Shabinder/SpotiFlyer](https://github.com/Shabinder/SpotiFlyer) – Kotlin Multiplatform Music Downloader, Supports Spotify /   Gaana / Youtube Music / Jio Saavn / SoundCloud.
@@ -2038,7 +2037,6 @@
 - [mingue/journal-viewer](https://github.com/mingue/journal-viewer) – Visualize your systemd logs with filters, themes... built on Rust & Vue
 - [mitsuki-launcher/mitsuki](https://github.com/mitsuki-launcher/mitsuki) – QtQuick based game launcher for Linux
 - [monroeclinton/mwm](https://github.com/monroeclinton/mwm) – My Window Manager
-- [moonrepo/moon](https://github.com/moonrepo/moon) – A build system and monorepo management tool for the web ecosystem, written in Rust.
 - [mountain-loop/yaak](https://github.com/mountain-loop/yaak) – The most intuitive desktop API client. Organize and execute REST, GraphQL, WebSockets, Server Sent Events, and gRPC 🦬
 - [mtkennerly/ludusavi](https://github.com/mtkennerly/ludusavi) – Backup tool for PC game saves
 - [mu-arch/skyfolder](https://github.com/mu-arch/skyfolder) – 🪂 SkyFolder shares your folders on the network!
@@ -2131,6 +2129,7 @@
 - [terhechte/Ebou](https://github.com/terhechte/Ebou) – A cross platform Mastodon Client written in Rust
 - [timvisee/ffsend](https://github.com/timvisee/ffsend) – :mailbox_with_mail: Easily and securely share files from the command line. A fully featured Firefox Send client.
 - [timvisee/lazymc](https://github.com/timvisee/lazymc) – 💤 Put your Minecraft server to rest when idle.
+- [titon/moon](https://github.com/titon/moon) – A build system and monorepo management tool for the web ecosystem, written in Rust.
 - [tkellogg/dura](https://github.com/tkellogg/dura) – You shouldn't ever lose your work if you're using Git
 - [tokio-rs/axum](https://github.com/tokio-rs/axum) – HTTP routing and request-handling library for Rust that focuses on ergonomics and modularity
 - [tokio-rs/tokio](https://github.com/tokio-rs/tokio) – A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...
@@ -2380,7 +2379,7 @@
 - [NurMarvin/discord-proxy](https://github.com/NurMarvin/discord-proxy) – Locally proxies a specific Discord build on your local machine
 - [OneKeyHQ/app-monorepo](https://github.com/OneKeyHQ/app-monorepo) – Secure, open source and community driven crypto wallet runs on all platforms and trusted by millions.
 - [OpenCTI-Platform/opencti](https://github.com/OpenCTI-Platform/opencti) – Open Cyber Threat Intelligence Platform
-- [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) – The open-source CapCut alternative
+- [OpenCut-app/editor](https://github.com/OpenCut-app/editor) – The open-source CapCut alternative
 - [PiotrMachowski/Home-Assistant-Lovelace-Local-Conditional-card](https://github.com/PiotrMachowski/Home-Assistant-Lovelace-Local-Conditional-card) – This card can show and hide a specific card on current device while not affecting other windows. It does not require any integration to run.
 - [PrinceBunBun981/VencordPlugins](https://github.com/PrinceBunBun981/VencordPlugins) – All of the public Vencord plugins I've worked on.
 - [QwikDev/partytown](https://github.com/QwikDev/partytown) – Relocate resource intensive third-party scripts off of the main thread and into a web worker. 🎉
@@ -2568,7 +2567,7 @@
 - [prayag17/Blink](https://github.com/prayag17/Blink) – Modern Desktop Jellyfin Client made with Tauri and React :atom_symbol:
 - [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) – JavaScript API for Chrome and Firefox
 - [r-renato/ha-card-weather-conditions](https://github.com/r-renato/ha-card-weather-conditions) – Weather condition card (Lovelace) for Home Assistant.
-- [rajnandan1/kener](https://github.com/rajnandan1/kener) – Stunning status pages, batteries included!
+- [rajnandan1/kener](https://github.com/rajnandan1/kener) – Stunning open source status pages, batteries included!
 - [rbrahul/deno_cron](https://github.com/rbrahul/deno_cron) – A cron Job scheduler for Deno that allows you to write human readable cron syntax with tons of flexibility
 - [readest/readest](https://github.com/readest/readest) – Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.
 - [relagit/relagit](https://github.com/relagit/relagit) – The elegant solution to graphical version control.
@@ -2684,7 +2683,7 @@
 ## Zig
 
 - [Aetherall/tobiifree](https://github.com/Aetherall/tobiifree) – Tobii Eye Tracker 5 For Linux and Web
-- [NilsIrl/dockerc](https://github.com/NilsIrl/dockerc) – container image to single executable compiler
+- [nilsirl/dockerc](https://github.com/nilsirl/dockerc) – container image to single executable compiler
 
 
 ## License
