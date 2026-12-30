@@ -2467,7 +2467,7 @@
 - [dubinc/dub.link](https://github.com/dubinc/dub.link) – The modern link attribution platform. Loved by world-class engineering teams at Twilio, Zillow, Jobber, Vercel, Raycast, and more.
 - [dyc3/opentogethertube](https://github.com/dyc3/opentogethertube) – Watch videos with your friends. The spiritual successor to TogetherTube, preserving the spirit of it's simple to use interface, while improving it's look, feel, and reliability.
 - [dyrector-io/dyrectorio](https://github.com/dyrector-io/dyrectorio) – dyrector.io is a self-hosted continuous delivery & deployment platform with version management.
-- [eduair94/warframe](https://github.com/eduair94/warframe) – Free real-time Warframe Market analytics & platinum trading tools — live prime prices, set-vs-parts, ducat/relic/riven value, vaulted tracking & flip finder. Live: warframe-app.digitalshopuy.com
+- [eduair94/warframe](https://github.com/eduair94/warframe) – Free, fan-made Warframe market analytics: prime set, relic, ducat and riven values, price trends, vaulted tracking and flip finder. With a public API, MCP server and Agent Skill. Live: tennoledger.com
 - [efzynx/truckers-tool-linux](https://github.com/efzynx/truckers-tool-linux) – A web-based save editor for Euro Truck Simulator 2 and American Truck Simulator on Linux. Edit your profile data (money, XP, skills) directly from the browser — no Windows tools needed.
 - [element-hq/element-desktop](https://github.com/element-hq/element-desktop) – A glossy Matrix collaboration client for desktop.
 - [ericwang401/echo-soundboard](https://github.com/ericwang401/echo-soundboard) – A free soundboard that looks beautiful and works
