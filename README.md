@@ -36,7 +36,6 @@
 - [JavaScript](#javascript)
 - [Jinja](#jinja)
 - [Jupyter Notebook](#jupyter-notebook)
-- [Just](#just)
 - [Kotlin](#kotlin)
 - [Liquid](#liquid)
 - [Logos](#logos)
@@ -529,7 +528,7 @@
 - [mozilla/DeepSpeech](https://github.com/mozilla/DeepSpeech) – DeepSpeech is an open source embedded (offline, on-device) speech-to-text engine which can run in real time on devices ranging from a Raspberry Pi 4 to high power GPU servers.
 - [namazso/OpenHashTab](https://github.com/namazso/OpenHashTab) – 📝 File hashing and checking shell extension
 - [netborg-afps/dxvk-low-latency](https://github.com/netborg-afps/dxvk-low-latency) – Enhances DXVK with low-latency frame pacing 
-- [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel) – A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.
+- [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel) – Moved to noctalia-dev/pollen. A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.
 - [nomacs/nomacs](https://github.com/nomacs/nomacs) – nomacs is a free image viewer for windows, linux, and mac systems.
 - [nvpro-samples/vk_raytrace](https://github.com/nvpro-samples/vk_raytrace) – Ray tracing glTF scene with Vulkan
 - [obsproject/obs-browser](https://github.com/obsproject/obs-browser) – CEF-based OBS Studio browser plugin
@@ -1172,12 +1171,6 @@
 - [neonbjb/tortoise-tts](https://github.com/neonbjb/tortoise-tts) – A multi-voice TTS system trained with an emphasis on quality
 - [suno-ai/bark](https://github.com/suno-ai/bark) – 🔊 Text-Prompted Generative Audio Model
 
-<div id="just"></div>
-
-## Just
-
-- [hahwul/DevSecOps](https://github.com/hahwul/DevSecOps) – ♾️ Collection and Roadmap for everyone who wants DevSecOps. Hope your DevOps are more safe 😎
-
 <div id="kotlin"></div>
 
 ## Kotlin
@@ -1342,6 +1335,7 @@
 - [flathub/org.freedesktop.LinuxAudio.Plugins.NeuralAmpModeler](https://github.com/flathub/org.freedesktop.LinuxAudio.Plugins.NeuralAmpModeler)
 - [fromtheexchange/image2svg-awesome](https://github.com/fromtheexchange/image2svg-awesome) – All about image tracing and vectorization—the conversion of a raster image (jpg/png) to a vector image (svg).
 - [gazorby/awesome-fish](https://github.com/gazorby/awesome-fish) – A curated list of packages, prompts, and resources for the fish shell.
+- [hahwul/DevSecOps](https://github.com/hahwul/DevSecOps) – ♾️ Collection and Roadmap for everyone who wants DevSecOps. Hope your DevOps are more safe 😎
 - [iKarwan/YTKillerPlus](https://github.com/iKarwan/YTKillerPlus) – a whole new YouTube Experience
 - [imthenachoman/How-To-Secure-A-Linux-Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) – An evolving how-to guide for securing a Linux server.
 - [ipfs/ipfs](https://github.com/ipfs/ipfs) – Peer-to-peer hypermedia protocol
